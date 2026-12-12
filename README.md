@@ -32,6 +32,7 @@ The skill contains didactic methods suitable for designing educational applicati
 - Choose methods from a concrete learning need and classroom context.
 - Support learner self-regulation in a shared cognitive space with AI (FALR framework: choice, cognitive pause, evaluation and self-direction) so learners do not copy answers without thinking.
 - Design useful help, error feedback and independent practice.
+- On the main branch, [investigate quiz grading errors](references/assessment.md#debugging-incorrect-grading) by reproducing the failure and testing the suspected cause before editing the answer key.
 - Separate goals, task difficulty, prerequisites and evidence of achievement.
 - Build trustworthy simulations and bounded AI tutoring when appropriate.
 - Consider accessibility, teacher control, learner data and operating constraints.
