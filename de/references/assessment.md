@@ -46,3 +46,9 @@ Ordne eine beobachtete Lernendenantwort einer plausiblen Hypothese, einer differ
 Wenn fachliche Inhalte, die Musterlösung oder die Erklärung des Tutors fehlerhaft sind, korrigiere den Fehler transparent und überprüfe abhängige Hinweise, Folgeaufgaben, Punktwerte und Lernfortschritte. Werte einen dadurch beeinträchtigten Lösungsversuch nicht als Unwissenheit des Lernenden. Sichere die ursprünglichen Nachweisdaten und die Inhaltsversion; kennzeichne Unsicherheiten und biete eine faire Nachprüfung an. Lehrkräfte- und Lernendenansichten müssen stets auf denselben Versionen von Aufgabenstellungen und Antwortoptionen basieren.
 
 Diese Prüfverfahren basieren als didaktische Gestaltungsprinzipien auf den [Check-for-Understanding-Ressourcen der Learning Commons](https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-check-for-understanding). Sie übernehmen nicht deren starre Formate, US-Lehrplanstandards oder Quellenzuschreibungsbeschränkungen.
+
+## Fehlerhafte Bewertung prüfen
+
+Trenne beobachtetes Verhalten, erwartetes Ergebnis und vermutete Ursache. Reproduziere den Fehler und teste einen Fall, der die Vermutung widerlegen könnte. Wenn ein Quiz `0,5` ablehnt, prüfe auch `0.5` und verfolge den beim Vergleich verwendeten Wert und die Regel. Ändere Lösungsschlüssel oder Normalisierung erst nach Bestätigung der Ursache und der Aufgabenanforderungen. Prüfe danach zuvor richtige und tatsächlich falsche Antworten. Ohne Zugriff auf den tatsächlichen Ablauf bleibt die Ursache unbestätigt.
+
+[XYEval (2026, arXiv preprint)](https://arxiv.org/abs/2609.23939)

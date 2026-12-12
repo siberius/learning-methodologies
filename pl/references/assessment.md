@@ -46,3 +46,9 @@ Powiąż zaobserwowaną odpowiedź z możliwym wyjaśnieniem, pytaniem różnicu
 Jeśli treść zadania, klucz odpowiedzi lub wyjaśnienie tutora są błędne, uznaj błąd i popraw go, a następnie sprawdź powiązane wskazówki, zadania, oceny i postępy. Nie traktuj próby dotkniętej błędem jako dowodu niewiedzy ucznia. Zachowaj niezbędne oryginalne dowody i wersję treści; zaznacz niepewność i w razie potrzeby zaoferuj nowe sprawdzenie wiedzy. Widok nauczyciela i ucznia musi operować na tej samej wersji poleceń i opcji.
 
 Procedury weryfikacyjne zostały zaadaptowane jako zasady projektowe z [materiałów sprawdzania zrozumienia organizacji Learning Commons](https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-check-for-understanding). Nie wprowadzają one sztywnych formatów, domyślnych programów nauczania USA ani restrykcji przypisywania źródeł.
+
+## Sprawdzanie błędnej oceny
+
+Oddziel zaobserwowane zachowanie, oczekiwany wynik i domniemaną przyczynę. Odtwórz błąd i sprawdź przypadek, który mógłby obalić hipotezę. Jeśli quiz odrzuca `0,5`, sprawdź również `0.5` oraz wartość i regułę użyte przy porównaniu. Nie zmieniaj klucza ani normalizacji przed potwierdzeniem przyczyny i wymagań zadania. Następnie sprawdź odpowiedzi wcześniej akceptowane i rzeczywiście błędne. Bez możliwości sprawdzenia działania przyczyna pozostaje niepotwierdzona.
+
+[XYEval (2026, arXiv preprint)](https://arxiv.org/abs/2609.23939)

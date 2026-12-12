@@ -30,7 +30,15 @@ Where feasible, compare an initial task with a comparable independent task after
 
 Track completion, usage, time, enjoyment, latency and errors as operational or experience indicators. Keep them separate from learning outcomes. Choose the least data needed for the instructional decision, and state what the evidence cannot establish.
 
+## Debugging incorrect grading
+
+Separate the observed behavior, expected result and proposed cause. Treat the cause as a hypothesis: reproduce the failure and try a case that could refute it. If a quiz rejects `0,5`, also try `0.5` and inspect the value and rule actually used in comparison. Do not change the answer key or normalize formats globally without confirming the cause and the task requirements. After a targeted fix, recheck previously accepted and genuinely incorrect answers. If the code or state cannot be inspected, mark the cause as unconfirmed. [Wu et al., XYEval (2026, preprint)](https://arxiv.org/abs/2609.23939) studied agents given misleading advice, not student learning.
+
 ## Sources
+
+- [Wisniewski, Zierer and Hattie, 2020](https://doi.org/10.3389/fpsyg.2019.03087): feedback effects vary with the information provided. Design an actionable next step and a chance to revise; do not mandate immediate feedback across tasks.
+- [Andrade, 2019](https://doi.org/10.3389/feduc.2019.00087): formative self-assessment uses criteria to guide revision. Let learners act on what they notice rather than just award themselves a mark.
+- [Double, McGrane and Hopfenbeck, 2020](https://doi.org/10.1007/s10648-019-09510-3): the meta-analysis supports formative peer assessment. Specify criteria and how comments will be used without treating one activity format as universally best.
 
 - [EEF, Teacher Feedback to Improve Pupil Learning](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback): learning intentions, evidence of gaps, purposeful timing and opportunities to act on feedback. This teacher-feedback guidance does not validate every AI feedback implementation.
 - [IES practice guide](https://ies.ed.gov/ncee/wwc/PracticeGuide/1): independent retrieval and delayed review inform the proposed evaluation approach.

@@ -26,6 +26,8 @@ Ask the learner to make a prediction and explain it before running the model whe
 
 Do not award understanding solely for reaching a target configuration. Seek an explanation, comparison, or transfer to a new case.
 
+[Lazonder and Harmsen's 2016 meta-analysis](https://doi.org/10.3102/0034654315627366) found an overall benefit of guidance in inquiry learning without establishing one best level of support for every age. Depending on prior experience, offer a trial table and a constrained first experiment, or let learners design the procedure. This is a design implication, not validation of a specific simulation.
+
 ## Historical and social role-play
 
 State whether a character is fictional, composite, or based on documented history. Keep sourced facts distinguishable from reconstructed speech. Give provenance for historical claims and acknowledge disputed interpretations when relevant. Do not claim authentic access to a person's thoughts or fabricate citations.

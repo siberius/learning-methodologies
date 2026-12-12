@@ -28,6 +28,8 @@ Samotné dosažení cílového nastavení nepovažuj za důkaz porozumění. Vy�
 
 V odborném výcviku a laboratoři stanov bezpečné limity modelu a vysvětli rozdíly proti reálnému zařízení. Úspěch v simulaci nepotvrzuje praktickou způsobilost. Nácvik nenahrazuje odborný dohled a schválené provozní postupy. Nepřidávej podrobné návody k rizikové fyzické činnosti nad rámec zadaného a odborně schváleného postupu.
 
+[Metaanalýza Lazondera a Harmsenové (2016)](https://doi.org/10.3102/0034654315627366) zjistila celkový přínos vedení při badatelském učení, nikoli jednu nejlepší míru opory pro každý věk. Podle předchozí zkušenosti nabídni například tabulku pokusů a omezený první pokus, nebo nech žáka navrhnout vlastní postup. Jde o návrhové využití zjištění, ne o ověření konkrétní simulace.
+
 ## Historické a společenské role
 
 Uveď, zda je postava smyšlená, složená z více předloh, nebo vychází z doložené historie. Odděl doložená fakta od rekonstruovaných promluv. U historických tvrzení uveď původ a podle potřeby sporné interpretace. Nepředstírej přístup k myšlenkám osob a nevymýšlej citace.

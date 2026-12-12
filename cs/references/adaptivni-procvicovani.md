@@ -26,4 +26,7 @@ Zaznamenej výsledek, podmínky pomoci, otevřené otázky a proveditelný dalš
 
 ## Zdroje
 
+- [Agarwalová, Nunesová a Bluntová, 2021](https://doi.org/10.1007/s10648-021-09595-9): přehled školních experimentů podporuje vybavování z paměti. Před odhalením řešení dej prostor pro vlastní pokus; rozpoznání možnosti eviduj odděleně od volného vybavení.
+- [Cepeda a kol., 2008](https://doi.org/10.1111/j.1467-9280.2008.02209.x): v experimentu s učením faktů závisel účinný rozestup na době do závěrečného testu. Při plánování vycházej z cíle uchování a organizace výuky; nepřebírej jeden univerzální interval.
+
 [Dokumentace Anki FSRS](https://docs.ankiweb.net/manual/deck-options), [Pelánek o vzdělávacím Elo](https://www.fi.muni.cz/~xpelanek/publications/CAE-elo.pdf) a [Settles a Meeder o HLR](https://research.duolingo.com/papers/settles.acl16.pdf). Popisují konkrétní modely a prostředí, ne účinnost nové aplikace. Při integraci knihovny ověř její aktuální dokumentaci.

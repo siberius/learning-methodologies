@@ -288,7 +288,15 @@ Pokud je to proveditelné, porovnej vstupní úlohu s obdobnou samostatnou úloh
 
 Dokončení, používání, čas, spokojenost, odezvu a technické chyby sleduj jako provozní či uživatelské ukazatele. Vyhodnocuj je odděleně od vzdělávacích výsledků. Sbírej pouze údaje potřebné pro dané rozhodnutí a uveď, co z nich nelze usuzovat.
 
+### Hodnocení: Revize chybného vyhodnocení
+
+Když je hodnocení chybné, odděl pozorované chování, očekávaný výsledek a navrženou příčinu. Příčinu ber jako hypotézu: nejdřív chybu zopakuj a zkus i případ, který ji může vyvrátit. Například pokud kvíz zamítne `0,5`, ověř také `0.5` a zjisti, jaká hodnota a které pravidlo se skutečně použily při porovnání. Neměň klíč ani plošně nenormalizuj formáty bez potvrzení příčiny a požadavků úlohy. Po cílené opravě ověř dříve správné i skutečně chybné odpovědi. Pokud kód nebo stav nelze ověřit, označ příčinu jako nepotvrzenou. Inspirace: [Wu a kol., XYEval (2026, preprint)](https://arxiv.org/abs/2609.23939) testuje agenty se zavádějící radou, nikoli učení žáků.
+
 ### Hodnocení: Zdroje a povaha doporučení
+
+- [Wisniewski, Zierer a Hattie, 2020](https://doi.org/10.3389/fpsyg.2019.03087): účinky zpětné vazby se liší podle informace, kterou žák dostane. Navrhni využitelný další krok a možnost opravy, nikoli plošný příkaz hodnotit ihned.
+- [Andradeová, 2019](https://doi.org/10.3389/feduc.2019.00087): formativní sebehodnocení pracuje s kritérii a vede k úpravě vlastní práce. Navrhni příležitost konkrétní zjištění využít, ne jen přidělit vlastní bod.
+- [Double, McGrane a Hopfenbecková, 2020](https://doi.org/10.1007/s10648-019-09510-3): metaanalýza vrstevnického hodnocení podporuje jeho formativní využití. Domluv kritéria a práci s komentářem; studie neurčuje jediný správný formát aktivity.
 
 - [EEF: Teacher Feedback to Improve Pupil Learning](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback): cíle, doklady nedostatků, účelné načasování a možnost zpětnou vazbu využít. Doporučení pro učitele neověřuje každou implementaci AI.
 - [IES: Organizing Instruction and Study to Improve Student Learning](https://ies.ed.gov/ncee/wwc/PracticeGuide/1): samostatné vybavování a opakování s odstupem podporují návrh ověřování.
@@ -337,6 +345,8 @@ Pokud to podporuje cíl, nech žáka před spuštěním vyslovit a vysvětlit p�
 Samotné dosažení cílového nastavení nepovažuj za důkaz porozumění. Vyžádej vysvětlení, porovnání nebo použití poznatku v nové situaci.
 
 V odborném výcviku a laboratoři stanov bezpečné limity modelu a vysvětli rozdíly proti reálnému zařízení. Úspěch v simulaci nepotvrzuje praktickou způsobilost. Nácvik nenahrazuje odborný dohled a schválené provozní postupy. Nepřidávej podrobné návody k rizikové fyzické činnosti nad rámec zadaného a odborně schváleného postupu.
+
+[Metaanalýza Lazondera a Harmsenové (2016)](https://doi.org/10.3102/0034654315627366) zjistila celkový přínos vedení při badatelském učení, nikoli jednu nejlepší míru opory pro každý věk. Podle předchozí zkušenosti nabídni například tabulku pokusů a omezený první pokus, nebo nech žáka navrhnout vlastní postup. Jde o návrhové využití zjištění, ne o ověření konkrétní simulace.
 
 ### Simulace: Historické a společenské role
 
@@ -826,6 +836,9 @@ Při výběru algoritmu využij udržovanou implementaci s ověřenou verzí. Pr
 Zaznamenej výsledek, podmínky pomoci, otevřené otázky a proveditelný další krok. Dokončení etapy odliš od doloženého zvládnutí. Vytvoření další etapy automaticky nedokončuje předchozí. Shrnutí zachová potřebné odkazy na důkazy a nejistotu, nikoli celé přepisy. Po návratu přiměřenou úlohou ověř zastaralé předpoklady; přerušení nemaže pokrok.
 
 ### Adaptivní procvičování: Zdroje
+
+- [Agarwalová, Nunesová a Bluntová, 2021](https://doi.org/10.1007/s10648-021-09595-9): přehled školních experimentů podporuje vybavování z paměti. Před odhalením řešení dej prostor pro vlastní pokus; rozpoznání možnosti eviduj odděleně od volného vybavení.
+- [Cepeda a kol., 2008](https://doi.org/10.1111/j.1467-9280.2008.02209.x): v experimentu s učením faktů závisel účinný rozestup na době do závěrečného testu. Při plánování vycházej z cíle uchování a organizace výuky; nepřebírej jeden univerzální interval.
 
 [Dokumentace Anki FSRS](https://docs.ankiweb.net/manual/deck-options), [Pelánek o vzdělávacím Elo](https://www.fi.muni.cz/~xpelanek/publications/CAE-elo.pdf) a [Settles a Meeder o HLR](https://research.duolingo.com/papers/settles.acl16.pdf). Popisují konkrétní modely a prostředí, ne účinnost nové aplikace. Při integraci knihovny ověř její aktuální dokumentaci.
 

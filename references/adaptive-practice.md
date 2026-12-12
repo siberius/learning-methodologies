@@ -26,4 +26,7 @@ Record the result, assistance conditions, unresolved questions and feasible next
 
 ## Sources
 
+- [Agarwal, Nunes and Blunt, 2021](https://doi.org/10.1007/s10648-021-09595-9): a classroom review supports retrieval practice. Allow an attempt before showing the answer; distinguish recognition from free recall when recording the result.
+- [Cepeda et al., 2008](https://doi.org/10.1111/j.1467-9280.2008.02209.x): in a factual-learning experiment, effective spacing varied with the time to the final test. Plan around the retention goal and teaching schedule rather than imposing a universal interval.
+
 [Anki FSRS documentation](https://docs.ankiweb.net/manual/deck-options), [Pelánek on educational Elo](https://www.fi.muni.cz/~xpelanek/publications/CAE-elo.pdf), and [Settles and Meeder on HLR](https://research.duolingo.com/papers/settles.acl16.pdf). These describe particular models and settings; they do not establish the effectiveness of a new app. Check current implementation documentation when integrating a library.

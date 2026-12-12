@@ -42,7 +42,15 @@ Pokud je to proveditelné, porovnej vstupní úlohu s obdobnou samostatnou úloh
 
 Dokončení, používání, čas, spokojenost, odezvu a technické chyby sleduj jako provozní či uživatelské ukazatele. Vyhodnocuj je odděleně od vzdělávacích výsledků. Sbírej pouze údaje potřebné pro dané rozhodnutí a uveď, co z nich nelze usuzovat.
 
+## Revize chybného vyhodnocení
+
+Když je hodnocení chybné, odděl pozorované chování, očekávaný výsledek a navrženou příčinu. Příčinu ber jako hypotézu: nejdřív chybu zopakuj a zkus i případ, který ji může vyvrátit. Například pokud kvíz zamítne `0,5`, ověř také `0.5` a zjisti, jaká hodnota a které pravidlo se skutečně použily při porovnání. Neměň klíč ani plošně nenormalizuj formáty bez potvrzení příčiny a požadavků úlohy. Po cílené opravě ověř dříve správné i skutečně chybné odpovědi. Pokud kód nebo stav nelze ověřit, označ příčinu jako nepotvrzenou. Inspirace: [Wu a kol., XYEval (2026, preprint)](https://arxiv.org/abs/2609.23939) testuje agenty se zavádějící radou, nikoli učení žáků.
+
 ## Zdroje a povaha doporučení
+
+- [Wisniewski, Zierer a Hattie, 2020](https://doi.org/10.3389/fpsyg.2019.03087): účinky zpětné vazby se liší podle informace, kterou žák dostane. Navrhni využitelný další krok a možnost opravy, nikoli plošný příkaz hodnotit ihned.
+- [Andradeová, 2019](https://doi.org/10.3389/feduc.2019.00087): formativní sebehodnocení pracuje s kritérii a vede k úpravě vlastní práce. Navrhni příležitost konkrétní zjištění využít, ne jen přidělit vlastní bod.
+- [Double, McGrane a Hopfenbecková, 2020](https://doi.org/10.1007/s10648-019-09510-3): metaanalýza vrstevnického hodnocení podporuje jeho formativní využití. Domluv kritéria a práci s komentářem; studie neurčuje jediný správný formát aktivity.
 
 - [EEF: Teacher Feedback to Improve Pupil Learning](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback): cíle, doklady nedostatků, účelné načasování a možnost zpětnou vazbu využít. Doporučení pro učitele neověřuje každou implementaci AI.
 - [IES: Organizing Instruction and Study to Improve Student Learning](https://ies.ed.gov/ncee/wwc/PracticeGuide/1): samostatné vybavování a opakování s odstupem podporují návrh ověřování.

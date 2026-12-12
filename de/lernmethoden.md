@@ -294,6 +294,12 @@ Wenn fachliche Inhalte, die Musterlösung oder die Erklärung des Tutors fehlerh
 
 Diese Prüfverfahren basieren als didaktische Gestaltungsprinzipien auf den [Check-for-Understanding-Ressourcen der Learning Commons](https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-check-for-understanding). Sie übernehmen nicht deren starre Formate, US-Lehrplanstandards oder Quellenzuschreibungsbeschränkungen.
 
+### Leistungsbeurteilung: Fehlerhafte Bewertung prüfen
+
+Trenne beobachtetes Verhalten, erwartetes Ergebnis und vermutete Ursache. Reproduziere den Fehler und teste einen Fall, der die Vermutung widerlegen könnte. Wenn ein Quiz `0,5` ablehnt, prüfe auch `0.5` und verfolge den beim Vergleich verwendeten Wert und die Regel. Ändere Lösungsschlüssel oder Normalisierung erst nach Bestätigung der Ursache und der Aufgabenanforderungen. Prüfe danach zuvor richtige und tatsächlich falsche Antworten. Ohne Zugriff auf den tatsächlichen Ablauf bleibt die Ursache unbestätigt.
+
+[XYEval (2026, arXiv preprint)](https://arxiv.org/abs/2609.23939)
+
 ## Reference: simulations
 
 Quellabschnitt: Simulationen und Rollenspiele

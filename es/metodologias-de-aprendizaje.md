@@ -277,6 +277,12 @@ Si contenido, clave o explicación del tutor son incorrectos, reconoce y corrige
 
 Estos procedimientos desarrollan principios de [Learning Commons para comprobar comprensión](https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-check-for-understanding). No importan formatos fijos, currículo estadounidense por defecto ni restricciones de atribución.
 
+### Evaluación: Revisar una calificación incorrecta
+
+Separa el comportamiento observado, el resultado esperado y la causa propuesta. Reproduce el fallo y prueba un caso que pueda refutar la hipótesis. Si el cuestionario rechaza `0,5`, prueba también `0.5` y comprueba qué valor y regla se usan al comparar. No cambies la clave ni la normalización hasta confirmar la causa y los requisitos de la actividad. Después comprueba respuestas antes aceptadas y respuestas realmente incorrectas. Si no puedes comprobar el proceso, deja la causa sin confirmar.
+
+[XYEval (2026, arXiv preprint)](https://arxiv.org/abs/2609.23939)
+
 ## Reference: simulations
 
 Sección de origen: Simulaciones y juego de roles

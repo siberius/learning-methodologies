@@ -46,3 +46,9 @@ Reliez chaque réponse observée à une explication plausible, à une question d
 Si le contenu, le corrigé ou l'explication du tuteur comporte une erreur, reconnaissez-la et corrigez-la sans délai, puis inspectez les indices associés, les tâches dépendantes, les scores et la progression enregistrée. Ne traitez pas une tentative faussée par un énoncé erroné comme une lacune de l'élève. Préservez les traces d'origine nécessaires et l'historique des versions de contenu ; signalez l'incertitude et proposez une nouvelle vérification équitable. Les vues enseignant et apprenant doivent s'appuyer sur la même version des énoncés et des options.
 
 Ces protocoles de vérification sont adaptés, en tant que principes de conception, des [ressources de vérification de la compréhension de Learning Commons](https://github.com/learning-commons-org/agent-skills/tree/main/skills/k12-check-for-understanding). Ils n'en reprennent ni les formats figés, ni les référentiels scolaires états-uniens par défaut, ni les restrictions d'attribution des sources.
+
+## Vérifier une notation erronée
+
+Distingue le comportement observé, le résultat attendu et la cause supposée. Reproduis l'erreur et essaie un cas qui pourrait réfuter l'hypothèse. Si un quiz rejette `0,5`, essaie aussi `0.5` et vérifie la valeur et la règle utilisées lors de la comparaison. Ne change ni le corrigé ni la normalisation sans confirmer la cause et les exigences de l'activité. Vérifie ensuite les réponses précédemment acceptées et les réponses réellement incorrectes. Si le traitement ne peut pas être vérifié, la cause reste non confirmée.
+
+[XYEval (2026, arXiv preprint)](https://arxiv.org/abs/2609.23939)

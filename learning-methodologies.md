@@ -275,7 +275,15 @@ Where feasible, compare an initial task with a comparable independent task after
 
 Track completion, usage, time, enjoyment, latency and errors as operational or experience indicators. Keep them separate from learning outcomes. Choose the least data needed for the instructional decision, and state what the evidence cannot establish.
 
+### Assessment: Debugging incorrect grading
+
+Separate the observed behavior, expected result and proposed cause. Treat the cause as a hypothesis: reproduce the failure and try a case that could refute it. If a quiz rejects `0,5`, also try `0.5` and inspect the value and rule actually used in comparison. Do not change the answer key or normalize formats globally without confirming the cause and the task requirements. After a targeted fix, recheck previously accepted and genuinely incorrect answers. If the code or state cannot be inspected, mark the cause as unconfirmed. [Wu et al., XYEval (2026, preprint)](https://arxiv.org/abs/2609.23939) studied agents given misleading advice, not student learning.
+
 ### Assessment: Sources
+
+- [Wisniewski, Zierer and Hattie, 2020](https://doi.org/10.3389/fpsyg.2019.03087): feedback effects vary with the information provided. Design an actionable next step and a chance to revise; do not mandate immediate feedback across tasks.
+- [Andrade, 2019](https://doi.org/10.3389/feduc.2019.00087): formative self-assessment uses criteria to guide revision. Let learners act on what they notice rather than just award themselves a mark.
+- [Double, McGrane and Hopfenbeck, 2020](https://doi.org/10.1007/s10648-019-09510-3): the meta-analysis supports formative peer assessment. Specify criteria and how comments will be used without treating one activity format as universally best.
 
 - [EEF, Teacher Feedback to Improve Pupil Learning](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback): learning intentions, evidence of gaps, purposeful timing and opportunities to act on feedback. This teacher-feedback guidance does not validate every AI feedback implementation.
 - [IES practice guide](https://ies.ed.gov/ncee/wwc/PracticeGuide/1): independent retrieval and delayed review inform the proposed evaluation approach.
@@ -322,6 +330,8 @@ Use a few checks that fit the model: a known example, a boundary case, unit cons
 Ask the learner to make a prediction and explain it before running the model when that supports the objective. Let them change meaningful inputs, observe the actual output, compare it with their prediction, and revise their explanation. Provide a debrief that distinguishes model behavior from real-world claims and asks where the model might fail.
 
 Do not award understanding solely for reaching a target configuration. Seek an explanation, comparison, or transfer to a new case.
+
+[Lazonder and Harmsen's 2016 meta-analysis](https://doi.org/10.3102/0034654315627366) found an overall benefit of guidance in inquiry learning without establishing one best level of support for every age. Depending on prior experience, offer a trial table and a constrained first experiment, or let learners design the procedure. This is a design implication, not validation of a specific simulation.
 
 ### Simulations: Historical and social role-play
 
@@ -767,6 +777,9 @@ Use a maintained, version-checked implementation if an algorithm is selected. Te
 Record the result, assistance conditions, unresolved questions and feasible next step. Completion of a phase is distinct from demonstrated mastery. Creating a new phase does not complete the previous one automatically. Summaries preserve necessary evidence pointers and uncertainty rather than entire transcripts. On return, verify stale assumptions with a proportionate task; interruptions should not erase progress.
 
 ### Adaptive Practice: Sources
+
+- [Agarwal, Nunes and Blunt, 2021](https://doi.org/10.1007/s10648-021-09595-9): a classroom review supports retrieval practice. Allow an attempt before showing the answer; distinguish recognition from free recall when recording the result.
+- [Cepeda et al., 2008](https://doi.org/10.1111/j.1467-9280.2008.02209.x): in a factual-learning experiment, effective spacing varied with the time to the final test. Plan around the retention goal and teaching schedule rather than imposing a universal interval.
 
 [Anki FSRS documentation](https://docs.ankiweb.net/manual/deck-options), [Pelánek on educational Elo](https://www.fi.muni.cz/~xpelanek/publications/CAE-elo.pdf), and [Settles and Meeder on HLR](https://research.duolingo.com/papers/settles.acl16.pdf). These describe particular models and settings; they do not establish the effectiveness of a new app. Check current implementation documentation when integrating a library.
 
