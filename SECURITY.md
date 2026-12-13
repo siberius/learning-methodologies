@@ -17,7 +17,7 @@ The instructions still shape what an agent does with the tools you have already 
 
 ## Installation and verification
 
-- Install a published tag rather than the default branch. The exact command is in the [README](README.md); `@v1.6.0` is the current one.
+- Install a published tag rather than the default branch. The exact command is in the [README](README.md); `@v1.6.2` is the current one.
 - The Skills CLI records the resolved commit and a hash of the installed files in `skills-lock.json`. `npx skills list` and `npx skills check` compare the installed copy with that record.
 - The manual route needs no installer: copy `SKILL.md`, `references/` and `LICENSE` into the skill directory of your client. See [usage and installation](docs/USAGE.md).
 - The generated standalone Markdown is a single file for agents that accept Markdown instructions directly.

@@ -15,7 +15,7 @@ El skill ofrece pocas opciones didácticas pertinentes ante una elección import
 Elige una edición con [Skills CLI](https://github.com/vercel-labs/skills). `-g` instala para el usuario y `-a codex` selecciona Codex. Usa `-a claude-code` para Claude Code u omite la opción para elegir interactivamente. Instala solo las ediciones que utilices.
 
 ```bash
-npx skills add siberius/learning-methodologies@v1.6.0 --skill metodologias-de-aprendizaje --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v1.6.2 --skill metodologias-de-aprendizaje --full-depth -g -a codex
 ```
 
 La etiqueta de versión mantiene la instalación en una versión publicada; la rama predeterminada puede ser más reciente. La CLI registra el commit resuelto y un hash de los archivos instalados en `skills-lock.json`, de modo que `npx skills list` y `npx skills check` pueden informar de diferencias en el disco.

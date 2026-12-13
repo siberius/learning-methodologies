@@ -15,7 +15,7 @@
 Встановіть україномовну версію за допомогою [Skills CLI](https://github.com/vercel-labs/skills). Прапорець `-g` означає встановлення для поточного користувача глобально; `-a codex` обирає агент Codex. Замініть його на `-a claude-code` для Claude Code або пропустіть цей параметр, щоб обрати агент інтерактивно:
 
 ```bash
-npx skills add siberius/learning-methodologies@v1.6.0 --skill metodyky-navchannya --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v1.6.2 --skill metodyky-navchannya --full-depth -g -a codex
 ```
 
 Тег версії утримує встановлення на опублікованому випуску; гілка за замовчуванням може бути новішою. CLI записує в `skills-lock.json` розв'язаний коміт і хеш встановлених файлів, тому `npx skills list` і `npx skills check` можуть повідомляти про відмінності на диску.

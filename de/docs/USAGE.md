@@ -15,7 +15,7 @@ Der Skill schlägt bei einer offenen, folgenreichen Entscheidung wenige relevant
 Installiere die deutsche Edition mit der [Skills CLI](https://github.com/vercel-labs/skills). `-g` wählt die globale Installation für den Benutzer; `-a codex` wählt Codex. Ersetze es durch `-a claude-code` für Claude Code oder lasse die Agenten-Option weg, um interaktiv auszuwählen:
 
 ```bash
-npx skills add siberius/learning-methodologies@v1.6.0 --skill lernmethoden --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v1.6.2 --skill lernmethoden --full-depth -g -a codex
 ```
 
 Der Versions-Tag hält die Installation auf einer veröffentlichten Fassung; der Standardbranch kann neuer sein. Die CLI trägt den aufgelösten Commit und einen Hash der installierten Dateien in `skills-lock.json` ein, sodass `npx skills list` und `npx skills check` Abweichungen auf der Festplatte melden.

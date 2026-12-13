@@ -15,7 +15,7 @@ Skill oferuje kilka adekwatnych opcji dydaktycznych, gdy pojawia się nowy istot
 Wybierz jedną wersję językową za pomocą narzędzia [Skills CLI](https://github.com/vercel-labs/skills). Flaga `-g` oznacza instalację na poziomie użytkownika, a `-a codex` wybiera klienta Codex. Zastąp ją `-a claude-code` dla Claude Code lub pomiń opcję agenta, aby dokonać wyboru interaktywnie. Instaluj tylko te wersje, z których faktycznie korzystasz.
 
 ```bash
-npx skills add siberius/learning-methodologies@v1.6.0 --skill metodyki-nauczania --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v1.6.2 --skill metodyki-nauczania --full-depth -g -a codex
 ```
 
 Tag wersji utrzymuje instalację na opublikowanym wydaniu; domyślna gałąź może być nowsza. CLI zapisuje w `skills-lock.json` rozwiązany commit i hash zainstalowanych plików, dzięki czemu `npx skills list` i `npx skills check` mogą zgłaszać różnice na dysku.

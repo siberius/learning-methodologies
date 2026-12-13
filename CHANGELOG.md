@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.6.2 (2026-12-13)
 
 - Add research notes to the Czech and English assessment, simulation and adaptive-practice references: informative feedback, formative self- and peer assessment, guidance in inquiry, retrieval and spacing. Distinguish design implications from evidence of classroom impact.
 - In all eight editions, reproduce incorrect grading and test a competing explanation before changing a quiz key or answer normalization. Cite XYEval as an agent benchmark preprint, not as evidence about student learning.
 - Add a manual validation scenario for misleading debugging advice and regenerate affected standalone editions.
+- Update all eight install guides to the pinned release tag `v1.6.2`.
 
 ## 1.6.1 (2026-11-22)
 
