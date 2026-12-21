@@ -1,8 +1,8 @@
 ---
 name: learning-methodologies
-description: Design or review educational applications by connecting learning goals, learner needs, activities, feedback and evidence of learning. Use for new learning tools or substantive changes to their teaching design. Do not apply to cosmetic changes or ordinary bug fixes without a learning-design issue.
+description: Create, didactically adapt or audit educational games, applications, simulations and quizzes by connecting learning goals, learner needs, activities, feedback and evidence of learning. Also use a lightweight route when the request explicitly or clearly calls for creating or adapting a specific educational task, including on paper, and requires a didactic decision about activity, support or assessment. Whole-lesson planning, ordinary content generation, and technical or cosmetic changes without didactic impact do not by themselves trigger this skill.
 metadata:
-  version: "1.6.2"
+  version: "2.0.0"
   license: "MIT"
   repo: "https://github.com/siberius/learning-methodologies"
   author: "Luděk Sušický"
@@ -25,17 +25,21 @@ Read [didactic rationale](#reference-didactic-rationale) when explaining why a m
 
 ## Guide the creator through decisions
 
+For a new application or game, or a substantial didactic redesign, proactively offer distinct pedagogical approaches for an unresolved consequential choice using [design dialogue](#reference-design-dialogue).
+
 At each substantive learning-design decision, revisit the goal, learner action, evidence, support and constraints. Use existing choices. For an unresolved consequential choice, offer a small relevant selection, usually two or three options, each with a plain-language description and a concrete application here. Recommend one and explain the main tradeoff; ask which approach the creator wants. Read [design dialogue](#reference-design-dialogue) when starting or revisiting such a choice. This governs the creator conversation, separately from the learner's tutor interaction.
 
 Do not reopen settled or declined choices without a relevant change. Honor explicit delegation of routine decisions and continue with a short rationale. Silence does not approve a scope expansion. While waiting, work on independent parts. A cosmetic change does not trigger this process.
 
 Load details by need: [methods](#reference-methods) for learning activities and support; [games](#reference-learning-games) for motivation and mechanics; [assessment](#reference-assessment) for evidence and scoring; [cognitive interface](#reference-cognitive-ux) for representations, multimedia and attention; [adaptive practice](#reference-adaptive-practice) for repeated sessions or difficulty selection. Use the existing conditional routes below for simulation, tutor state and runtime AI. Read the relevant method before offering it; do not load every reference.
 
-Translate the chosen method into observable product behavior and a meaningful check. Distinguish offered, selected, implemented and verified decisions. Technical verification does not establish learning effectiveness.
+If a chosen method changes what the learner sees, what happens next or what counts as evidence, use **From a choice to a product** in [design dialogue](#reference-design-dialogue) before coding. Specify the behavior, then implement and test the agreed scope. A paper task needs no software specification. For an independent check where the first attempt is evidence, enforce three rules in code: hide earlier worked answers, lock the first complete submission, and track case exposure, hints and solution reveals separately from resettable UI state. Verify each rule through an actual interaction. Distinguish offered, selected, implemented and verified decisions. Technical verification does not establish learning effectiveness.
 
 ## Working route
 
 Use this route at the depth the task needs: establish the goal and constraints, choose a method for the learning obstacle, connect the learner's activity to evidence, implement within scope and check the result. For a review, inspect the existing design instead of implementing. Reuse known context; do not require a planning document for every step.
+
+For an explicit or clear request to create or adapt a specific educational task, including on paper, use a lightweight route when activity, support or assessment needs a didactic decision. Connect the goal and learner needs to the activity, feedback and evidence; provide the exact learner-facing task and a teacher's answer key with assessment criteria. If the goal is to check transfer, include a complete new learner-facing case with no hints, and specify what the learner must justify in the teacher key. Do not require a second task for ordinary practice. Adapt the output format to the request; four parts are not required. If the teacher asks to compare how to design the task first, or a genuine consequential design choice is open, offer two or three concise feasible alternatives and a recommendation before writing the final task. When the brief is settled, provide the task directly. Whole-lesson planning and ordinary content generation alone do not activate this route.
 
 Read [decision examples](#reference-decision-examples) when help, alternative answers or uncertain curriculum alignment needs clarification. They illustrate decisions, not scripts to copy into every lesson.
 
@@ -43,7 +47,7 @@ Read [decision examples](#reference-decision-examples) when help, alternative an
 
 Use information already present in the request, project and supplied materials. For context gaps, ask only about information that materially changes the design. For minor uncertainties, state a reasonable assumption and proceed. Avoid a fixed questionnaire or repeated approval for ordinary choices already covered by the request.
 
-Identify the context that changes the design: learners and prior knowledge, subject, intended outcomes, classroom or independent use, available time and devices, language, accessibility needs, and any supplied curriculum. Follow a curriculum when relevant to the setting; do not assume one national framework. Choose tone from the context and author preference. Do not infer attention, motivation, ability or preferred pedagogy from generation labels.
+Identify the context that changes the design: learners and prior knowledge, subject, intended outcomes, classroom or independent use, available time and devices, language, accessibility needs, and any supplied curriculum. Follow a curriculum when relevant to the setting; do not assume one national framework. Respond in the language requested by the user, or use the language of their request by default. Output language does not determine the curriculum. For work explicitly situated in the Czech education system where curriculum or school requirements matter, consult [Czech curriculum guidance](#reference-czech-curriculum). Choose tone from the context and author preference. Do not infer attention, motivation, ability or preferred pedagogy from generation labels.
 
 Include the surrounding teaching activity where useful: preparation, individual or group work, teacher intervention, discussion and follow-up. A teacher-led demonstration may need a good discussion prompt; accounts and individual scores are not required.
 
@@ -63,7 +67,7 @@ The method reference explicitly covers Socratic learning, the Feynman technique,
 
 Bloom's taxonomy describes cognitive goals and knowledge types. Keep difficulty and prerequisites separate; do not require six locked levels. For practical, interpersonal or other outcomes, choose evidence that fits the outcome and acknowledge what an on-screen task cannot establish.
 
-## Choose a realistic realization
+## Choose a feasible implementation
 
 Distinguish AI used to build the application from AI used by learners in the finished product. Choose among reviewed static content, deterministic interactions or simulations, and runtime AI according to the goal and operating constraints. Hints, feedback and spaced practice can work without an AI service.
 
@@ -79,7 +83,7 @@ Read [tutor modes and continuity](#reference-tutor-state) when implementing mult
 
 Provide a useful next step after an error. In practice, allow help and a route to direct explanation or a worked solution when needed; avoid endless questioning. Reduce assistance based on independent performance, while keeping requested support available. An assessment may restrict assistance under explicit conditions.
 
-Distinguish independent success, supported success, exposure to the answer and uncertainty. One correct guess, a confidence statement or two supported successes do not automatically establish mastery. Do not infer stable ability, motivation or a disorder from a short interaction.
+Distinguish independent success, supported success, exposure to the answer and uncertainty. Performance after help does not count as independent; use a genuinely unseen case without content help to check independence. For transfer, change a condition that matters to the skill being assessed. One correct guess, a confidence statement or two supported successes do not automatically establish mastery. Do not infer stable ability, motivation or a disorder from a short interaction. When an open response cannot be judged reliably, offer verified support or teacher review instead of inventing a verdict.
 
 Read [assessment](#reference-assessment) when designing scored tasks, rubrics, adaptivity or learning evaluation. Check subject correctness, plausible alternatives, numerical units and tolerances, and whether the task really requires the intended performance. Preserve valid alternative explanations and methods. Keep game rewards and speed separate from achievement unless they serve an explicit goal.
 
@@ -245,6 +249,10 @@ For implementation, use stable concept identifiers and typed, directed relations
 Source section: Evidence, assessment and feedback
 
 
+### Assessment: Check that a hint leaves work for the learner
+
+If a hint should lead to another learner attempt, point to a principle or an input to examine. Leave the key inference to the learner. Review the hint together with the task, answer choices, visuals and earlier hints in the order the learner sees them. If this combination lets the learner copy the result or the deciding step without using the target skill, treat it as explanation or solution reveal. Offer that separately in practice and mark supported work when relevant. Only require an unseen case when independent performance is actually being assessed. Let the teacher set support to suit the goal; access accommodations are not automatically content hints.
+
 ### Assessment: Start with the decision
 
 For each important learning goal, specify the learner's action, evidence collected, success criteria and the next instructional decision. Include conditions such as access to hints, reference material, collaboration and time limits. Set practical or social criteria where those are the intended outcomes, rather than substituting a recall quiz.
@@ -257,7 +265,23 @@ In practice mode, learners may request explanations, retry and use graduated sup
 
 In an assessment mode, define permitted assistance and scoring before the attempt. Keep tutoring assistance consistent with those conditions. Explain whether feedback is immediate or deferred and why. Do not silently transfer practice scores into consequential grades. Formative assessment uses evidence to adjust learning; summative assessment reports achievement against defined criteria. A score without a subsequent decision does not itself constitute formative assessment.
 
+### Assessment: Choice, independence and reasoning
+
+When a task requires a choice and an explanation, report and evaluate **choice correctness**, **independence on this case**, and **reasoning review status** separately. For example: “Correct choice · unassisted attempt · explanation pending review.” An unassisted attempt can be wrong. Record hints and corrections against the practice case; a genuinely unseen check without content assistance can be unassisted even if the learner used a hint earlier in practice.
+
+A missing required explanation makes a submission incomplete. A substantively wrong explanation can still be complete. Without a validated way to assess free text, mark the explanation as pending review and do not award reasoning points automatically. Length, matching keywords, and a correct choice do not establish sound reasoning. Score a structured link between observation and conclusion only if it fits the learning goal and accepts valid alternatives. A correct match is not evidence that the learner can explain it unaided in their own words.
+
+Test a wrong practice attempt followed by a hint and a correction. On the new case, try a correct choice with both a contradictory explanation and a valid paraphrase. In practice, feedback on an error should enable a next step. If the first complete submission is used as evidence, preserve its record. Label review or correction separately.
+
+### Assessment: Hand off results when needed
+
+If a teacher needs to see a response or explanation, agree on when and where. For immediate review, a legible result in the current tab is enough; say if reset or closing the page clears it. For later review, use the simplest agreed path (for example, local print or download without automatic sharing). Before resetting a result that has not been handed off, offer to keep it or explicitly discard it. A download is not confirmation that the teacher received the result. Starting a download does not prove that the file exists. If later handoff matters, let the learner verify that the file is available before clearing the result, or explicitly discard it.
+
+Include the case ID, first choice or performance, independence status, and explanation if needed. A later attempt must not replace the first-attempt evidence. Keep teacher keys out; do not add names, accounts or storage without need and approval. On a shared device, do not expose a previous learner's free text after it has been discarded or a new group starts. If several cases are open, check the handoff by reopening each old case, not just the one visible at reset. Keep the record of which cases were shown separate, within the agreed scope; clearing answers during a device handoff must not by itself make a previously shown case count as new.
+
 ### Assessment: Design trustworthy tasks
+
+When the application measures first independent performance, check the actual interface for answers leaked in placeholders, examples, headings or later tasks shown early. Revising a submitted check must not rewrite the first-attempt status. Returning to or reloading the same case is practice, not new independent evidence. If the application does not know whether the learner already used a hint or saw the solution for that case, do not label the attempt “without help”, even in practice. Mark independence as unverified or offer a case whose novelty you can establish. In a scored interface that relies on stored history, test both a failed read and a failed write; neither may make an old case appear new. Do not retain answer text merely to track help.
 
 Check the answer key, explanation and plausible alternatives. For multiple-choice tasks, prefer meaningful distractors linked to known errors and avoid accidental clues. For open responses, accept equivalent wording, valid alternative methods and stated assumptions. Do not make one model answer the only correct formulation.
 
@@ -704,15 +728,44 @@ Take known audience, prior knowledge, goal, jurisdiction, devices, time and cons
 
 These are opportunities, not mandatory stops. Combine related choices in a small project. Present only viable options, with a short description, an example in this product and the consequential cost, data need or limitation. Recommend an option and ask one focused question. Allow a simple version or deferral where useful; do not require the creator to know theory names. Additional methods are available on request.
 
+### Design Dialogue: Choose an approach for a new build or redesign
+
+For a new application or game, or a substantial didactic redesign, consider the overall learning approach, not only individual tasks or hints. A teacher need not know method names or request alternatives to receive guidance:
+
+1. Use the goal, learning obstacle, prior knowledge, available time and other known constraints to identify any unresolved consequential choice. Respect an already chosen method and explicit delegation within its scope. Minor or cosmetic changes and work within a chosen method do not require an alternatives menu, an option quota or a long interview. If only one approach is realistically viable, explain why without inventing alternatives.
+2. Where the choice remains open and multiple approaches are viable, proactively offer two or three that differ in how learning happens, not merely in labels, visuals or hints. Describe each in everyday language first; optionally add the method name in parentheses. For each, state what the learner does, exactly what the application does after a relevant learner action, what support is available and when, what observable performance would count as evidence of learning (including independent performance when that is the goal), and the main difference, cost or condition of suitability. While the choice is open, present two or three short side-by-side options with the same fields: learner action, application response and support, evidence, and main constraint. Recommend one only after that comparison. Do not write a detailed timing or implementation plan just for the recommended choice yet. A second method mentioned only in the closing question does not count.
+3. For a redesign, specify for each option which existing functions remain and which change. Add a new system or runtime AI only when it serves a concrete learning need within scope, never just to make a variant look different.
+4. Recommend one approach with a reason tied to this context. If a consequential choice remains unresolved and has not been delegated, ask one focused choice question and wait before implementing the dependent design; continue independent work. If the choice is already made or delegated, proceed within that scope with a brief rationale rather than reopening it.
+
+When selecting evidence, match it to the goal. If explaining or justifying is the goal, a correct choice or number alone is not enough: ask for a reason, a relevant action, or a representation that shows the reasoning. Do not require a separate explanation when exploration or practicing a procedure is the goal and observable behavior is sufficient. For a consequential check, ask whether guessing, copying, or repeating a revealed answer would pass. If so, fix the evidence rather than redesigning the whole activity. For formative use, add one or two practical next steps when useful; do not infer why a learner erred from a response alone.
+
 ### Design Dialogue: Remember decisions
 
 Reuse the conversation for small tasks; for longer work use the project's existing design record. Keep goal, constraints, method ID, reason, status, declined alternatives and unresolved questions. Suggested statuses: `offered`, `selected`, `implemented`, `verified`, `deferred`, `declined`. Keep this separate from learner records. A new requirement reopens only affected decisions; explain why. Do not equate lack of response with selection. Continue independent work while a material choice is pending.
 
+### Design Dialogue: When approaches are combined
+
+Choose the main approach for the goal. Add another method only when it addresses a specific learning obstacle without undermining the main activity. For an open choice, two genuinely different combinations can be useful. Describe their sequence and when help arrives. For example, an example shown before an attempt supports practice; an attempt before the example can show initial understanding. The same correct answer does not mean the same thing in both sequences. Once a choice is made, detail only that sequence. Use one method if it is sufficient.
+
 ### Design Dialogue: From a choice to a product
 
-Use the method card's learner action, evidence, support and check. Keep one coherent learning sequence; explain incompatible choices. A worked example can precede later retrieval; productive failure needs subsequent consolidation. Neither implies testing on every screen.
+After the method is chosen, sketch the key interactions before implementation. Use short rules: **learner action → visible application response → what the teacher can infer → a reproducible check**. Use the existing implementation plan or test notes; a small change needs only a few lines. In a redesign, name what must stay intact. For a design-only request, hand over the rules and checks without changing the product.
 
-For an offline fractions activity: “I recommend combining pieces and showing the matching fraction because the goal is equivalence. A number line instead emphasizes equal position; completing a worked example provides more initial support. Which should be the main activity?” Later, offer a new task without pieces or an error-analysis task to check transfer. Do not repeat the initial interview.
+When practice and independent assessment coexist, write the acceptance checks before writing the handler. For a first-attempt check, use a stable case identifier and guard the submission handler as well as disabling its controls. An incomplete submission is validation, not an attempt. Keep the case's exposure and first-attempt record separate from resettable view state. Before handoff, inspect and exercise the handlers that enter assessment, accept an answer and reset the view. If the task requests code only, do this in your working notes or review; don't substitute a plan for code.
+
+Define how the phases work:
+
+- If the chosen sequence requires practice completion before the independent check, define what counts as completion (for example, a correct repair, with help if allowed). Reflect that prerequisite in the controls. At the start of the submission handler, require both completed practice and an active assessment phase; otherwise return without evaluating or changing the record. Check practice completion in the entry handler too. Preserve an intentional skip and describe how it affects interpretation. Test initial entry, wrong and incomplete practice, successful entry, and reset. If state is local, say where it persists and whether it survives a change of browser.
+- Deliver the teacher answer key and marking guidance outside the learner page. Keep them out of hidden panels, HTML comments, and learner prints or exports. A brief note about the method without answers may remain. If the requested output is only one learner HTML file, omit the teacher key from it. Local practice scoring may need evaluation data, which the learner can inspect; do not present an offline file as a secure exam.
+
+- Define entry and exit for each phase. Before a response, check the entire learner-facing view for cues, including an earlier worked example, defaults and feedback left on screen. Assistance and solution reveal are different events; neither supports an independent result on that case.
+- Use an unseen case that requires the target skill. Follow the declared assessment rules: protect the first submission if it is the evidence; during an independent check, do not give corrections that disclose the answer or turn later edited responses into first attempts. Help remains available in practice or a clearly marked review.
+- Keep attempt and exposure status attached to the case for the period you claim to measure. Clearing the interface does not clear exposure. If the app forgets after a reload or restart, state that limit; do not silently label a repeated case as fresh. Keep only the data the check needs. Give feedback through the input modes the activity supports, including keyboard where applicable.
+- Run the relevant ordinary path and a likely false-success path in the actual interface, including phase change or reset if they can alter the result. Check that the existing product still works after a retrofit. Report separately what was planned, implemented, tested or left unverified.
+
+These rules adapt to the intended method. A simulation may only need a predictable response, units and a test at a meaningful boundary. A paper activity needs a usable task and teacher criteria, not software states.
+
+For an offline fractions activity, compare two approaches: (1) Build two fractions from pieces. The app aligns the wholes and shows the notation after an attempt; matching areas are visible evidence, but prepared pieces constrain the choices. (2) Place two fractions on a number line. The app shows coinciding positions after placement; the positions provide evidence, but learners must already read the scale. For beginners comparing equal parts of the same whole, recommend pieces. Ask which approach should guide the activity. To check transfer later, change the representation or ask learners to analyze an error.
 
 The creator is commissioning an application. Do not turn this conversation into mandatory tutoring, coding homework or unfinished TODOs. At handoff show where each selected method works, what was checked and what remains uncertain. Automatic skill discovery depends on the host; test discovery separately from behavior after invocation.
 
@@ -808,3 +861,56 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+---
+
+## Reference: czech-curriculum
+
+# České školní prostředí a kurikulární návaznost
+
+Tuto referenci čti, pokud se úkol vztahuje ke konkrétní české škole, kurikulu, zkoušce nebo organizaci výuky. Český jazyk sám není takovým důvodem. U malé pomůcky ověř jen údaje potřebné pro rozhodnutí.
+
+## Urči použitý rámec
+
+Podle úkolu zjisti typ školy, obor, ročník, předmět či oblast a konkrétní dokumenty. Neomezuj české vzdělávání na základní školu: předškolní, gymnaziální, odborné, speciální či jiné vzdělávání mají odlišný kontext. U odborného vzdělávání může být potřebný kód oboru a vazba na praktickou přípravu. Dospělí nebo neformální kroužek nemusí pracovat podle RVP.
+
+Rozlišuj rámcový program, školní ŠVP, používaný tematický či učební plán a zadání konkrétní aktivity. Z veřejného RVP neodvozuj, co přesně škola zařazuje do daného ročníku. Verzi a použitelnost dokumentu ověř pro konkrétní školu, obor a období; automaticky nepřepínej na nejnovější nalezený dokument. Termíny změn a podmínky přechodu nepřebírej ze staré paměti modelu.
+
+RVP ověřuj samostatně v odpovídajícím oficiálním zdroji a odděluj rámec od jeho použitelnosti pro školu a období. ŠVP pro projekt použij jen, když ho zadavatel či vývojář dodá nebo výslovně označí konkrétní dokument jako podklad. Samotný název školy nebo soubor nalezený na webu nenahrazuje určení podkladu. Pokud se dodaný výňatek a jiná verze rozcházejí, nepřepínej podle stáří nebo podobnosti; uveď rozdíl a omezení.
+
+Z určeného výňatku potvrď jen doloženou dílčí vazbu a jen pro ročník a období, které podklad pokrývá. Pokud výňatek nemá jistou verzi nebo ročník, lze jej použít jako nezávaznou inspiraci, nikoli k potvrzení souladu školního programu. Bez určeného ŠVP uveď „ŠVP/ročník: neověřeno“. Obecnou pomůcku ani doloženou dílčí vazbu na RVP kvůli tomu neblokuj.
+
+## Dolož mapování
+
+Pokud máš ověřený přímý odkaz na dokument, uveď jej kliknutelně u názvu podkladu; v mapování alespoň jednou zopakuj stránku nebo oddíl, pokud jsou doložené. Nestačí uvést jen katalog, pokud je k dispozici přesný dokument. Dolož jen to, co žák skutečně musí udělat: kdyby mohl úlohu dokončit náhodnou volbou, opisem nebo zopakováním odhaleného řešení, nepovažuj to za samostatný doklad požadovaného výkonu.
+
+U každé podstatné vazby odděl stav RVP a stav ŠVP/ročníku: například **RVP: doložena dílčí vazba** a **ŠVP/ročník: neověřeno**. Jestliže je konkrétní dokument k jinému oboru, stupni nebo období, jako podklad pro ověřenou vazbu jej nepoužívej. Odděl identitu doloženého dokumentu, datum účinnosti a platnost pro daný ročník školy. Pokud podklad uvádí jen datum databáze nebo seznamu, nevkládej toto datum do citace, sloupce verze ani k názvu dokumentu. Datum můžeš uvést jen jako výslovně označené metadata databáze, nikoli ve tvaru „RVP od …“ nebo „účinné od …“. Nemáš-li pro účinnost konkrétní oporu v dokumentu či opatření, napiš „datum účinnosti neověřeno“. Z parafráze nevyvozuj doslovné znění; popis označ jako parafrázi a cituj jen ověřený oddíl. Pracovní značky jako [D], [P], [IS] a [DT] označ jako lokální štítky; nevydávej je za oficiální kódy a žádný kód nedoplňuj, není-li v podkladu uveden. Pojmenování tabulky převezmi z dokumentu, například „výsledky vzdělávání“ v konkrétním RVP SOV.
+
+Pro podstatné vazby zachyť dokument a verzi, oddíl nebo ověřený identifikátor, přesné relevantní znění a rozsah aktivity. Vytvářej úsporný záznam:
+
+| Podklad | Znění či odkaz | Cíl aktivity | Činnost a doklad | Stav RVP | Stav ŠVP/ročníku |
+|---|---|---|---|---|---|
+| Konkrétní RVP a případně ŠVP | Přesný doložený oddíl | Vlastní operacionalizace cíle | Co žák provede a podle čeho se to posoudí | Doložená dílčí vazba / předběžně / bez správného podkladu | Dílčí vazba podle určeného výňatku / neověřeno |
+
+Nevymýšlej kód nebo citaci, aby tabulka působila dokončeně. Rozlišuj očekávané výstupy a očekávané výsledky učení podle použitého rámce. Nezaměňuj výsledek pro uzlový bod s povinným výsledkem jedné vyučovací hodiny. Kompetence, gramotnosti a průřezová témata přiřazuj jen při věcné vazbě; nezahrnuj automaticky vše. Konkrétní dílčí úloha nedokládá úplné naplnění celého rámcového cíle.
+
+## Organizace a různorodost třídy
+
+Zvaž délku hodiny včetně přesunů a spuštění, sdílená zařízení, projekci, výpadek připojení a způsob zásahu učitele. Nevnucuj jednotlivé účty aktivitě na společné tabuli. Při skupinové práci rozlišuj společný výsledek a doklad jednotlivce. Nabídni navazující otázku nebo pokračování pro rychlejší žáky místo pouhého zvyšování množství stejné práce.
+
+Čtenářskou, jazykovou a oborovou náročnost posuzuj odděleně. U češtiny jako druhého jazyka podle cíle pomůže vysvětlení pojmů, názorný příklad, rozdělení zadání nebo přiměřená alternativa odpovědi. Nepředpokládej nižší oborové schopnosti podle znalosti češtiny a nesnižuj automaticky vzdělávací cíl. Pravopis zachovej jako kritérium, pokud je sám cílem. Potřeby přístupnosti a podpory projednávej funkčně s učitelem, bez zbytečných citlivých dokumentů a nálepkování.
+
+## Zkoušky a odborná praxe
+
+Při přípravě na přijímací, maturitní či profesní zkoušku ověř pro příslušný rok oficiální specifikaci a podmínky. Vlastní procvičovací úlohy neoznačuj za oficiální a neupravuj bez upozornění kritéria skutečné zkoušky. Přístupnost procvičování a oficiální úpravy zkušebních podmínek jsou odlišná rozhodnutí. Nezaváděj univerzální převod procent na známky.
+
+Laboratorní a profesní simulace může připravovat na výkon. Bez příslušného praktického ověření nedokládá bezpečnou manipulaci ani profesní způsobilost. Pro práci s reálným zařízením zohledni odpovědného učitele, místní postupy a bezpečnostní podmínky. Nevytvářej automatickou certifikaci ze skóre simulace.
+
+## Zdroje a aktuálnost
+
+Při použití konkrétního dokumentu zaznamenej jeho verzi a datum ověření. Prohledávač a metodický komentář nejsou automaticky závazným zněním; ověř charakter zdroje. Soukromé podklady školy používej jen v potřebném rozsahu a podle oprávnění. Pro právní a provozní rozhodnutí ověř aktuální relevantní pravidla, neslibuj obecnou zákonnost produktu.
+
+- [MŠMT: přehled RVP](https://edu.gov.cz/dokumenty/rvp-ramcove-vzdelavaci-programy/): výběr odpovídajícího rámce.
+- [NPI: Prohlédnout RVP](https://prohlednout.rvp.cz/): dokumenty a rozlišená metodická podpora.
+- [CERMAT: specifikace JPZ](https://prijimacky.cermat.gov.cz/menu/specifikace-pozadavku-k-jpz.html): příklad průběžně ověřovaného podkladu pro zkouškovou přípravu.
+- [NPI: čeština jako druhý jazyk](https://zapojmevsechny.cz/clanek/392-co-mam-delat-kdyz-zacinam-ucit-cestinu-jako-druhy-jazyk): metodický vstup k jazykové podpoře; konkrétní podmínky a aktuální kurikulum ověř podle situace.

@@ -1,10 +1,10 @@
 ---
 name: vzdelavaci-metodiky
-description: Navrhuje a posuzuje vzdělávací aplikace propojením cílů, činnosti žáka, podpory a dokladů učení. Použij při tvorbě, podstatné změně výuky nebo pedagogickém auditu kvízu, hry, simulace či trenažéru. Podle kontextu řeší české RVP/ŠVP. Nepoužívej pro kosmetickou změnu nebo běžnou technickou opravu bez didaktického dopadu.
+description: Tvoří, didakticky upravuje a audituje vzdělávací hry, aplikace, simulace a kvízy propojením vzdělávacích cílů, potřeb žáka, činností, zpětné vazby a dokladů učení. Lehkou cestu použij také při výslovném nebo zřejmém požadavku na tvorbu či úpravu konkrétní vzdělávací úlohy včetně papírové, pokud vyžaduje didaktické rozhodnutí o aktivitě, podpoře nebo ověření. Plánování celé hodiny, obyčejné generování obsahu a technické či kosmetické změny bez didaktického dopadu samy tento skill nespouštějí.
 metadata:
-  version: "1.6.2"
+  version: "2.0.0"
   language: "cs"
-  based_on: "learning-methodologies@1.6.2"
+  based_on: "learning-methodologies@2.0.0"
   license: "MIT"
   author: "Luděk Sušický"
   repo: "https://github.com/siberius/learning-methodologies"
@@ -27,17 +27,21 @@ Při vysvětlování vhodnosti metody a jejího provedení čti [didaktické zd�
 
 ## Provázej tvůrce rozhodováním
 
+Při tvorbě nové aplikace či hry nebo zásadní didaktické přestavbě aktivně nabídni odlišné pedagogické přístupy k nevyřešené zásadní volbě podle [dialogu návrhu](#reference-dialog-navrhu).
+
 Při každém podstatném didaktickém rozhodnutí posuď cíl, činnost žáka, doklad učení, podporu a podmínky. Využij dřívější volby. U otevřené významné volby nabídni malý relevantní výběr, zpravidla dvě až tři možnosti, se stručným srozumitelným popisem a příkladem použití v tomto projektu. Jednu doporuč, vysvětli podstatný dopad a zeptej se, kterou cestu tvůrce chce. Při zahájení nebo obnovení takové volby čti [dialog návrhu](#reference-dialog-navrhu). Rozhovor s tvůrcem odliš od výukového dialogu se žákem.
 
 Vyřešené a odmítnuté volby neotvírej bez relevantní změny. Respektuj výslovné delegování běžných rozhodnutí a pokračuj s krátkým zdůvodněním. Mlčení neschvaluje rozšíření rozsahu. Při čekání pracuj na nezávislých částech. Kosmetická úprava tento postup nespouští.
 
 Podrobnosti vybírej podle potřeby: [metody](#reference-metody) pro činnost a podporu; [hry](#reference-vzdelavaci-hry) pro motivaci a mechaniky; [hodnocení](#reference-hodnoceni) pro důkazy a bodování; [kognitivní rozhraní](#reference-kognitivni-rozhrani) pro reprezentace, multimédia a pozornost; [adaptivní procvičování](#reference-adaptivni-procvicovani) pro opakované návraty a výběr obtížnosti. Simulace, stav tutora a živou AI načítej podle podmínek níže. Před nabídkou si přečti relevantní metodu; nenačítej všechny reference.
 
-Zvolenou metodu převeď do pozorovatelného chování aplikace a smysluplné kontroly. Rozliš nabídnuto, vybráno, implementováno a ověřeno. Technické ověření nedokládá vzdělávací účinnost.
+Když zvolená metoda mění, co žák vidí, co následuje nebo co dokládá jeho výkon, použij před psaním kódu oddíl **Od volby k produktu** v [dialogu návrhu](#reference-dialog-navrhu). Popiš chování, pak je v domluveném rozsahu realizuj a otestuj. Papírová úloha nepotřebuje specifikaci programu. Když má být dokladem první samostatný pokus, prosazuj v kódu tři pravidla: skryj dříve řešený vzor, uzamkni první úplné odevzdání a záznam o zobrazení případu, nápovědy a řešení odděl od stavu rozhraní, který se resetuje. Každé pravidlo ověř skutečným průchodem. Rozliš nabídnuto, vybráno, implementováno a ověřeno. Technické ověření nedokládá vzdělávací účinnost.
 
 ## Stručný pracovní postup
 
 Postup přizpůsob úkolu: zjisti cíl a podmínky, vyber metodu podle překážky v učení, propoj činnost žáka s dokladem učení, implementuj v zadaném rozsahu a ověř výsledek. Při revizi místo implementace posuď existující návrh. Využij známý kontext; jednotlivé kroky nevyžadují samostatné plánovací dokumenty.
+
+Při výslovném nebo zřejmém požadavku na tvorbu či úpravu konkrétní vzdělávací úlohy včetně papírové použij lehkou cestu, pokud aktivita, podpora nebo ověření potřebují didaktické rozhodnutí. Propoj cíl a potřeby žáka s činností, zpětnou vazbou a dokladem učení; dodej doslovné zadání pro žáka a učitelský klíč s kritérii posouzení. Když je cílem ověřit přenos, přidej úplné zadání nového případu bez nápovědy a v učitelském klíči uveď, co má žák zdůvodnit. Při běžném procvičování druhou úlohu nevynucuj. Formát výstupu přizpůsob žádosti; čtyři části nejsou povinné. Pokud učitel chce nejdřív porovnat, jak úlohu postavit, nebo zbývá reálná zásadní volba, nabídni stručně dvě či tři proveditelné varianty a doporučení před hotovým zadáním; při jasném přímém zadání úlohu rovnou připrav. Plánování celé hodiny ani obyčejné generování obsahu samy tuto cestu nespouštějí.
 
 [Příklady rozhodování](#reference-priklady-rozhodovani) čti při nejasnosti kolem pomoci, alternativních odpovědí nebo kurikulární návaznosti. Ukazují rozhodnutí, nejsou scénářem pro každou lekci.
 
@@ -49,7 +53,7 @@ Zohledni předchozí znalosti, věk či ročník, obor, cíl, jazyk, potřeby p�
 
 Tón vycházej z kontextu a preference autora. Z generačního označení neodvozuj pozornost, motivaci, schopnosti ani potřebu memů. Český jazyk aplikace sám neznamená povinnost pracovat podle RVP; odborné školení dospělých může mít jiný rámec.
 
-Při skutečné vazbě na českou školu čti [české školní prostředí](#reference-ceske-skolstvi). Zjisti potřebný typ školy, obor a použitou verzi RVP/ŠVP. Ověřenou návaznost odliš od pracovního návrhu. Nevymýšlej kódy ani znění očekávaných výstupů či výsledků učení a nepředstírej znalost nedodaného ŠVP.
+Při skutečné vazbě na českou školu čti [české školní prostředí](#reference-ceske-skolstvi). Zjisti potřebný typ školy, obor a použitou verzi RVP; ověř vazbu v oficiálním zdroji. ŠVP použij jen jako podklad dodaný nebo výslovně určený zadavatelem či vývojářem. Stav vazby na RVP odděl od stavu ŠVP a ročníku. Nevymýšlej kódy ani znění očekávaných výstupů či výsledků učení.
 
 Rozliš věk, vzdělávací roli a zkušenost s tématem; dítě, žák, student a dospělý účastník nejsou zaměnitelné kategorie ani stupně schopností. Při vymezování či změně cílové skupiny čti profil účastníka v [dialogu návrhu](#reference-dialog-navrhu). Označení a podporu přizpůsob konkrétnímu prostředí, v obecné části používej neutrální pojmenování. Tvůrce, učící se člověk a doprovázející učitel či rodič mohou být různé osoby.
 
@@ -83,7 +87,7 @@ Při implementaci vícekrokového tutora, přechodů mezi procvičováním a ov�
 
 Po chybě nabídni využitelný další krok. V procvičování zpřístupni pomoc a cestu k přímému vysvětlení či komentovanému řešení. Nenech žáka uvíznout v nekonečném dotazování. Podporu omezuj podle samostatného výkonu, ale zachovej možnost znovu o pomoc požádat. Ověřovací režim může mít předem vysvětlená jiná pravidla.
 
-Rozlišuj samostatný výsledek, výsledek s pomocí, zobrazení řešení a nejistotu. Jedno správné tipnutí ani dva úspěchy po nápovědě automaticky nedokládají zvládnutí učiva. Z krátké interakce nevyvozuj diagnózu, trvalou schopnost nebo motivaci.
+Rozlišuj samostatný výsledek, výsledek s pomocí, zobrazení řešení a nejistotu. Výkon po pomoci se nepočítá jako samostatný; samostatnost ověř dosud neviděným případem bez obsahové pomoci. Při ověřování přenosu změň podmínku, na níž ověřovaná dovednost závisí. Jedno správné tipnutí ani dva úspěchy po nápovědě automaticky nedokládají zvládnutí učiva. Z krátké interakce nevyvozuj diagnózu, trvalou schopnost nebo motivaci. Pokud otevřenou odpověď nelze spolehlivě posoudit, nabídni ověřenou podporu nebo posouzení učitele místo vymyšleného verdiktu.
 
 Při bodování, rubrikách, adaptivitě a vyhodnocování učení čti [hodnocení a zpětnou vazbu](#reference-hodnoceni). Ověř obsah, přijatelná alternativní řešení, jednotky a tolerance. Čtenářská a jazyková náročnost nemá bezdůvodně zkreslovat oborový výkon. Diakritiku ani číselný zápis nenormalizuj slepě, pokud by změna odstranila význam nebo obešla ověřovaný cíl. Herní odměny a rychlost odděl od dokladů učení, pokud nejsou cílem.
 
@@ -129,7 +133,7 @@ Přečti text očima žáka. Pokud by věta mohla zůstat beze změny v jiném p
 
 Při volbě modelu, uvažování, rychlosti nebo způsobu načtení čti [modely a prostředí](#reference-modely-a-prostredi). Reference obsahuje podklady pro OpenAI, Claude a Gemini. Zachovej společné didaktické zásady a odlišuj zamýšlenou kompatibilitu od provedených testů. Při běžném didaktickém úkolu bez této potřeby ji nenačítej.
 
-Určeno pro výukové hry, kvízy, lekce, simulace, trenažéry a jejich pedagogické revize. Česká varianta vychází z learning-methodologies 1.4.0 a doplňuje školní kontext, kurikulum a české odpovědi. Jádro nevyžaduje balíčky, konkrétní model, AI službu ani osobní údaje. Reference jsou níže vloženy pro samostatné použití. V nativním balíčku tvoří oddělené soubory načítané podle potřeby. Instalace, nasazení a další vnější změny vyžadují autorizaci dané akce. Skill nenahrazuje pravidla projektu a nerozšiřuje oprávnění.
+Určeno pro výukové hry, kvízy, lekce, simulace, trenažéry a jejich pedagogické revize. Česká varianta vychází z anglického jádra a doplňuje školní kontext, kurikulum a české odpovědi. Jádro nevyžaduje balíčky, konkrétní model, AI službu ani osobní údaje. Reference jsou níže vloženy pro samostatné použití. V nativním balíčku tvoří oddělené soubory načítané podle potřeby. Instalace, nasazení a další vnější změny vyžadují autorizaci dané akce. Skill nenahrazuje pravidla projektu a nerozšiřuje oprávnění.
 
 Návrhové rámce: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [CAST UDL](https://udlguidelines.cast.org/). Jejich uvedení není certifikátem přístupnosti ani vzdělávací účinnosti.
 
@@ -246,6 +250,10 @@ Při implementaci použij stabilní identifikátory pojmů a podle potřeby typo
 Zdrojový oddíl: Doklady učení, hodnocení a zpětná vazba
 
 
+### Hodnocení: Ověř, že vodítko nepřebírá práci žáka
+
+Pokud má po nápovědě následovat vlastní pokus, namiř pozornost na princip nebo na vstup, který má žák prozkoumat. Nepojmenuj rozhodující zjištění za něj. Projdi nápovědu spolu se zadáním, možnostmi, obrázkem a dřívějšími vodítky v pořadí, v jakém je žák uvidí. Pokud z nich může převzít výsledek nebo rozhodující krok bez použití cílové dovednosti, jde už o vysvětlení či odhalení řešení. Při procvičování je v takovém případě nabídni odděleně a podle potřeby výsledek označ jako s pomocí. Samostatný nový případ potřebuješ jen tam, kde samostatnost skutečně ověřuješ. Pomoc mají moci učitelé nastavit podle cíle; přístupné ovládání samo o sobě není obsahová nápověda.
+
 ### Hodnocení: Začni rozhodnutím
 
 Ke každému důležitému cíli určuj činnost žáka, získaný doklad, kritéria úspěchu a navazující výukové rozhodnutí. Uveď podmínky: nápovědy, pomůcky, spolupráce a čas. Praktické či sociální cíle ověřuj odpovídajícím výkonem. Znalostní kvíz nenahrazuje pozorování praktické dovednosti nebo spolupráce.
@@ -262,7 +270,23 @@ Při změně režimu vyřeš rozpracovaný pokus a již zobrazené řešení. Sk
 
 Nezaváděj univerzální procentní hranice pro známky ani jednotnou stupnici pro všechny cíle. Pravidla konkrétní školy či kurzu si nech doložit. Vlastní metodický návrh označ jako návrh; netvrď, že představuje školní nebo právní požadavek. Ve třídě rozliš skupinový produkt a individuální výkon. Úspěch skupiny automaticky nepřipisuj každému členovi.
 
+### Hodnocení: Volba, samostatnost a zdůvodnění
+
+Když úloha vyžaduje volbu se zdůvodněním, zobraz a vyhodnocuj zvlášť **správnost volby**, **samostatnost na tomto případu** a **stav posouzení zdůvodnění**. Například „Volba správná · samostatný pokus · zdůvodnění k posouzení“. Samostatný pokus může být chybný. Nápovědu a opravu v nácviku zaznamenej u nácviku; nový dosud neviděný případ bez obsahové pomoci je samostatný, i když žák předtím využil nápovědu jinde.
+
+Chybějící povinné zdůvodnění je neúplná odpověď. Věcně chybný důvod může být úplná odpověď. Bez ověřeného posouzení volného textu napiš „Zdůvodnění k posouzení“ a nepřiděluj za něj automaticky body. Samotná délka, přítomnost slov nebo správná volba neprokazují správný důvod. Strukturovanou vazbu mezi pozorováním a závěrem vyhodnoť jen tehdy, když odpovídá cíli a pravidlo přijímá i platné alternativy. Správné spárování samo nedokládá volné vysvětlení.
+
+Ověř jeden průchod s chybným nácvikem, vodítkem a opravou. Na nové kartě zkus správnou volbu s rozporným důvodem i s platnou parafrází. Při nácviku má chyba vést k dalšímu kroku. Je-li dokladem první úplný pokus, jeho záznam se nemění. Rozbor nebo opravu označ odděleně.
+
+### Hodnocení: Předej výsledek, jen když je potřeba
+
+Má-li učitel vidět konkrétní odpověď nebo důvod, určete kdy a kde. Pro okamžité ukázání stačí čitelný výsledek v otevřené kartě s upozorněním, že reset nebo zavření text smaže. Pro pozdější předání zvol nejmenší dohodnutý způsob (např. místní tisk nebo stažení bez automatického sdílení). Před resetem s dosud nepředaným výsledkem nabídni jeho zachování nebo výslovné zahození. Nepiš „předáno učiteli“, dokud proběhlo jen stažení. Spuštění stahování samo nezaručí, že soubor vznikl. Při pozdějším předání nech žáka před smazáním ověřit, že soubor má, nebo nechat výsledek výslovně zahodit.
+
+U předávaného dokladu zachovej ID případu, první volbu či výkon, stav samostatnosti a důvod, pokud ho učitel potřebuje. Pozdější pokus nesmí nahradit doklad o prvním. Nepřidávej klíč, jména, účet ani úložiště bez potřeby a souhlasu. Na sdíleném zařízení po zahození textu nebo zahájení práce další skupiny nezpřístupňuj předchozí volnou odpověď. Je-li otevřeno více případů, zkontroluj předání i po návratu ke každému z nich, nejen na obrazovce viditelné při resetu. Záznam o zobrazení případu drž odděleně v domluveném rozsahu; smazání odpovědí při předání zařízení nesmí samo o sobě změnit dříve zobrazenou úlohu na novou.
+
 ### Hodnocení: Navrhuj důvěryhodné úlohy
+
+Pokud aplikace měří první samostatný výkon, ověř přímo v rozhraní, že řešení není v zástupném textu pole, ukázce, nadpisu ani předem viditelné pokročilé úloze. Po uzavření pokusu nejde opravou změnit původní výsledek na první samostatný. Opakování stejného případu po návratu nebo obnovení není nový doklad. Pokud aplikace neví, zda u tohoto případu už žák použil nápovědu nebo viděl řešení, neoznačuj pokus „bez pomoci“ ani v nácviku. Uveď, že samostatnost není ověřená, nebo nabídni případ, o němž můžeš doložit, že je nový. Pokud se aplikace při hodnocení opírá o uloženou historii, ověř zvlášť selhání čtení i zápisu. Ani jedno nesmí ze starého případu udělat nový. Kvůli samotnému rozlišení pomoci neukládej text odpovědi.
 
 Ověř klíč odpovědí, vysvětlení a přijatelné alternativy. U výběrových úloh používej smysluplné chybné možnosti odvozené od typických omylů a odstraň nechtěné nápovědy. U otevřených odpovědí přijímej rovnocenné formulace, jiné správné postupy a uvedené předpoklady. Jediná vzorová věta nesmí představovat celý prostor správných řešení.
 
@@ -408,15 +432,21 @@ Podle úkolu zjisti typ školy, obor, ročník, předmět či oblast a konkrétn
 
 Rozlišuj rámcový program, školní ŠVP, používaný tematický či učební plán a zadání konkrétní aktivity. Z veřejného RVP neodvozuj, co přesně škola zařazuje do daného ročníku. Verzi a použitelnost dokumentu ověř pro konkrétní školu, obor a období; automaticky nepřepínej na nejnovější nalezený dokument. Termíny změn a podmínky přechodu nepřebírej ze staré paměti modelu.
 
-Pokud podklady chybějí, můžeš navrhnout samostatně popsaný vzdělávací cíl. Označ návaznost jako předběžnou a uveď, co musí potvrdit učitel. Netvrď soulad s nedodaným ŠVP. Chybějící ŠVP nemusí blokovat vytvoření obecné pomůcky, pokud nevytváříš neověřenou deklaraci nebo závažné hodnocení.
+RVP ověřuj samostatně v odpovídajícím oficiálním zdroji a odděluj rámec od jeho použitelnosti pro školu a období. ŠVP pro projekt použij jen, když ho zadavatel či vývojář dodá nebo výslovně označí konkrétní dokument jako podklad. Samotný název školy nebo soubor nalezený na webu nenahrazuje určení podkladu. Pokud se dodaný výňatek a jiná verze rozcházejí, nepřepínej podle stáří nebo podobnosti; uveď rozdíl a omezení.
+
+Z určeného výňatku potvrď jen doloženou dílčí vazbu a jen pro ročník a období, které podklad pokrývá. Pokud výňatek nemá jistou verzi nebo ročník, lze jej použít jako nezávaznou inspiraci, nikoli k potvrzení souladu školního programu. Bez určeného ŠVP uveď „ŠVP/ročník: neověřeno“. Obecnou pomůcku ani doloženou dílčí vazbu na RVP kvůli tomu neblokuj.
 
 ### České školství: Dolož mapování
 
+Pokud máš ověřený přímý odkaz na dokument, uveď jej kliknutelně u názvu podkladu; v mapování alespoň jednou zopakuj stránku nebo oddíl, pokud jsou doložené. Nestačí uvést jen katalog, pokud je k dispozici přesný dokument. Dolož jen to, co žák skutečně musí udělat: kdyby mohl úlohu dokončit náhodnou volbou, opisem nebo zopakováním odhaleného řešení, nepovažuj to za samostatný doklad požadovaného výkonu.
+
+U každé podstatné vazby odděl stav RVP a stav ŠVP/ročníku: například **RVP: doložena dílčí vazba** a **ŠVP/ročník: neověřeno**. Jestliže je konkrétní dokument k jinému oboru, stupni nebo období, jako podklad pro ověřenou vazbu jej nepoužívej. Odděl identitu doloženého dokumentu, datum účinnosti a platnost pro daný ročník školy. Pokud podklad uvádí jen datum databáze nebo seznamu, nevkládej toto datum do citace, sloupce verze ani k názvu dokumentu. Datum můžeš uvést jen jako výslovně označené metadata databáze, nikoli ve tvaru „RVP od …“ nebo „účinné od …“. Nemáš-li pro účinnost konkrétní oporu v dokumentu či opatření, napiš „datum účinnosti neověřeno“. Z parafráze nevyvozuj doslovné znění; popis označ jako parafrázi a cituj jen ověřený oddíl. Pracovní značky jako [D], [P], [IS] a [DT] označ jako lokální štítky; nevydávej je za oficiální kódy a žádný kód nedoplňuj, není-li v podkladu uveden. Pojmenování tabulky převezmi z dokumentu, například „výsledky vzdělávání“ v konkrétním RVP SOV.
+
 Pro podstatné vazby zachyť dokument a verzi, oddíl nebo ověřený identifikátor, přesné relevantní znění a rozsah aktivity. Vytvářej úsporný záznam:
 
-| Podklad | Znění či odkaz | Cíl aktivity | Činnost a doklad | Stav ověření |
-|---|---|---|---|---|
-| Konkrétní dodaný RVP/ŠVP | Přesný doložený oddíl | Vlastní operacionalizace cíle | Co žák provede a podle čeho se to posoudí | Ověřeno, nebo návrh k potvrzení |
+| Podklad | Znění či odkaz | Cíl aktivity | Činnost a doklad | Stav RVP | Stav ŠVP/ročníku |
+|---|---|---|---|---|---|
+| Konkrétní RVP a případně ŠVP | Přesný doložený oddíl | Vlastní operacionalizace cíle | Co žák provede a podle čeho se to posoudí | Doložená dílčí vazba / předběžně / bez správného podkladu | Dílčí vazba podle určeného výňatku / neověřeno |
 
 Nevymýšlej kód nebo citaci, aby tabulka působila dokončeně. Rozlišuj očekávané výstupy a očekávané výsledky učení podle použitého rámce. Nezaměňuj výsledek pro uzlový bod s povinným výsledkem jedné vyučovací hodiny. Kompetence, gramotnosti a průřezová témata přiřazuj jen při věcné vazbě; nezahrnuj automaticky vše. Konkrétní dílčí úloha nedokládá úplné naplnění celého rámcového cíle.
 
@@ -763,15 +793,44 @@ Převezmi známé uživatele, vstupní znalosti, cíl, zemi, zařízení, čas a
 
 Jde o příležitosti, ne povinné zastávky. V malém projektu spoj související volby. Nabídni jen proveditelné možnosti: krátký popis, příklad v aplikaci a podstatnou náročnost, datovou potřebu či omezení. Doporuč variantu a polož jednu konkrétní otázku. Podle situace umožni jednoduchou verzi nebo odložení; nevyžaduj znalost odborných názvů. Další metody rozveď na žádost.
 
+### Dialog návrhu: Vyber přístup pro novou tvorbu nebo přestavbu
+
+Při tvorbě nové aplikace či hry nebo zásadní didaktické přestavbě posuď celkový přístup k učení, nejen jednotlivou úlohu či nápovědu. Učitel nemusí znát názvy metod ani požádat o alternativy, aby dostal vedení:
+
+1. Z cíle, překážky v učení, vstupních znalostí, dostupného času a dalších známých omezení urči případnou nevyřešenou zásadní volbu. Respektuj již zvolenou metodu a výslovné delegování v jeho rozsahu. U drobností, kosmetiky a práce v rámci zvolené metody nevynucuj nabídku alternativ, počet možností ani dlouhý rozhovor. Je-li reálně schůdný jediný přístup, vysvětli proč a nevymýšlej alternativy.
+2. Pokud volba zůstává otevřená a více přístupů je proveditelných, aktivně nabídni dva až tři, které se liší způsobem učení, nejen názvem, vzhledem či nápovědou. Každý nejdřív popiš běžnými slovy; název metody můžeš přidat v závorce. U každého uveď, co žák dělá, co přesně aplikace udělá po relevantní žákově akci, jakou oporu nabízí a kdy, jaký pozorovatelný výkon bude dokladem učení (včetně samostatného výkonu, pokud je cílem), a podstatný rozdíl, náklad či podmínku vhodnosti. Když učitel výběr ještě neudělal, nejdřív ukaž vedle sebe obě nebo všechny cesty v krátkých blocích stejné stavby: činnost žáka, reakce aplikace a opora, doklad učení, hlavní omezení. Až potom doporuč jednu; podrobný časový scénář nebo technické provedení zatím nepředkládej jen pro doporučenou variantu. Druhý přístup zmíněný až jako otázka se nepočítá.
+3. Při přestavbě u každé varianty upřesni, které existující funkce zůstanou a které se změní. Nový systém či živou AI přidávej jen pro konkrétní potřebu učení v zadaném rozsahu, nikdy pouze pro odlišení varianty.
+4. Doporuč jeden přístup s důvodem navázaným na tento kontext. Zůstává-li zásadní volba nevyřešená a nebyla delegována, polož jednu konkrétní otázku k výběru a před implementací závislého návrhu vyčkej; pokračuj v nezávislé práci. Je-li již vybráno nebo delegováno, pokračuj v daném rozsahu s krátkým zdůvodněním a volbu znovu neotvírej.
+
+Doklad přizpůsob cíli. Má-li žák vysvětlit nebo zdůvodnit, správná volba či číslo samy nestačí: vyžádej důvod, vhodný krok nebo zobrazení postupu. Při zkoumání nebo nácviku nevynucuj zvláštní vysvětlení, pokud stačí pozorovatelné jednání. U zásadního ověření vyzkoušej zkratku: projde žák i pouhým tipem, opisem nebo zopakováním odhalené odpovědi? Pokud ano, uprav jen příslušný doklad, ne celou aktivitu. Pro formativní použití popiš podle potřeby jeden či dva konkrétní další kroky po pozorované reakci; příčinu chyby jen předpokládej, pokud ji reakce sama nedokládá.
+
 ### Dialog návrhu: Pamatuj si rozhodnutí
 
 Malé práci stačí rozhovor; u delší využij existující návrhový záznam projektu. Uchovej cíl, omezení, ID metody, důvod, stav, odmítnuté alternativy a otevřené otázky. Možné stavy: `offered`, `selected`, `implemented`, `verified`, `deferred`, `declined`. Záznam drž odděleně od údajů žáků. Změna požadavku otevírá jen dotčené volby; vysvětli proč. Neodpovězení není výběr. Během čekání na zásadní volbu pokračuj v nezávislé práci.
 
+### Dialog návrhu: Když se metody kombinují
+
+Vyber hlavní postup podle cíle. Další metodu přidej, jen když řeší konkrétní překážku a nenaruší hlavní činnost. U otevřené volby můžeš srovnat i dvě odlišné kombinace. Popiš pořadí a okamžik, kdy přichází pomoc. Například příklad před pokusem slouží k nácviku; pokus před příkladem může ukázat počáteční porozumění. Stejná správná odpověď proto v obou případech neznamená totéž. Po výběru rozepiš pouze zvolený průchod. Stačí-li jedna metoda, další nepřidávej.
+
 ### Dialog návrhu: Od volby k produktu
 
-Použij činnost, důkaz, podporu a kontrolu z karty metody. Vytvoř související průchod a vysvětli neslučitelné volby. Řešený příklad může předcházet pozdějšímu vybavování; produktivní neúspěch potřebuje následné uspořádání a vysvětlení. Ani jedno neznamená testovat na každé obrazovce.
+Po výběru metody si před programováním krátce rozepiš klíčové situace: **co udělá žák → co ukáže nebo udělá aplikace → co z toho může vyčíst učitel → jak se chování ověří**. Stačí několik řádků v existujícím návrhu nebo testech. U přestavby uveď, co musí zůstat funkční. Pokud učitel chce jen návrh, předej pravidla a postup kontroly; aplikaci neměň.
 
-U offline aktivity se zlomky: „Doporučuji skládání dílků se souvisejícím zápisem, protože cílem je stejná hodnota různých zlomků. Číselná osa zvýrazní stejnou polohu; doplňování řešeného příkladu poskytne větší počáteční oporu. Který způsob má být hlavní?“ Později nabídni nový úkol bez dílků nebo rozbor chyby k ověření přenosu. Úvodní rozhovor neopakuj.
+Když aplikace kombinuje procvičování se samostatným ověřením, připrav si ověřovací kroky před psaním obsluhy tlačítek. Je-li dokladem první pokus, dej případu stálý identifikátor. Další odevzdání odmítni přímo v obsluze, nestačí tlačítko vypnout. Neúplný formulář vyvolá upozornění a nezapočte pokus. Záznam o prvním pokusu a odhalení případu odděl od stavu rozhraní, který se resetuje. Před odevzdáním projdi kód i chování vstupu do ověření, odevzdání a resetu. Pokud zadání chce jen kód, nenahrazuj ho plánem.
+
+Vymez chování jednotlivých fází:
+
+- Pokud zvolený postup vyžaduje dokončit nácvik před ověřením, uveď, co se počítá jako jeho dokončení (např. správná oprava, případně s pomocí). Podmínku promítni do ovládacích prvků. Na začátku obsluhy odevzdání ověř, zda samostatná fáze skutečně běží a nácvik je dokončen; jinak skonči bez vyhodnocení a změny záznamu. Stejnou podmínku nácviku ověř i při vstupu do fáze. Povolené přeskočení zachovej a jeho dopad na výklad výsledku popiš. Ověř začátek, chybný a neúplný nácvik, odemčení po dokončení i reset. U lokálního stavu přiznej, kde se uchovává a zda přežije změnu prohlížeče.
+- Učitelský klíč a vodítka pro posuzování žákovských odpovědí předej mimo žákovskou stránku. Nevkládej je do skrytého panelu, komentáře HTML ani žákovského tisku či exportu. Ve stránce smí zůstat metodická poznámka bez řešení. Chce-li zadavatel jen jeden žákovský HTML soubor, učitelský klíč do něj nepřidávej. Lokální automatická kontrola může obsahovat vyhodnocovací data nutná pro nácvik, ta však nejsou před žákem zabezpečená; offline soubor nevydávej za zabezpečenou zkoušku.
+
+- Urči, čím fáze začíná a končí. Před odpovědí zkontroluj celé rozhraní: řešený příklad z předchozí fáze, předvyplněné hodnoty i starou zpětnou vazbu. Nápověda a zobrazení řešení jsou různé události; po žádné z nich už stejný případ nedokládá samostatný výkon.
+- Použij dosud neviděný případ, který opravdu vyžaduje ověřovanou dovednost. Pokud má být dokladem první odevzdání, zachovej ho proti dodatečnému přepsání. Během samostatné fáze neprozrazuj řešení v opravné hlášce ani nepočítej opravený pokus jako první. Pomoc zůstává dostupná při nácviku nebo v označeném rozboru.
+- Pokus a zobrazení řešení sleduj pro daný případ po dobu, o níž podáváš zprávu. Vyčištění formuláře z již viděného případu nedělá nový. Pokud se stav po obnovení stránky či ukončení smaže, tuto mez přiznej; známý případ neoznačuj za nový. Uchovávej jen potřebná data. Zpětná vazba musí fungovat i podporovaným ovládáním, například klávesnicí.
+- Ověř v aplikaci běžný průchod i situaci, která by mohla vést k falešnému úspěchu. Pokud stav ovlivňuje změna fáze nebo restart, otestuj je. U přestavby ověř zachované funkce. Při předání rozliš, co je navrženo, provedeno, otestováno nebo ještě neověřeno.
+
+Rozsah určuje metoda. U simulace může stačit ověřit reakci na změnu vstupu, jednotky a jeden důležitý mezní případ. Papírové úloze stačí použitelné zadání a učitelská kritéria.
+
+U offline aktivity se zlomky porovnej dvě cesty. (1) Žák složí dva zlomky z dílků. Aplikace zarovná celky a po pokusu ukáže zápis. Shodné plochy jsou viditelným dokladem, ale připravené dílky omezují výběr. (2) Žák vyznačí dva zlomky na číselné ose. Aplikace po umístění zvýrazní shodnou polohu. Dokladem je umístění na ose, žák ale musí umět číst stupnici. Začátečníkům, kteří porovnávají části stejně velkého celku, doporuč dílky. Zeptej se, kterou cestu má aktivita využít. Při pozdějším ověření přenosu změň znázornění nebo nech žáka rozebrat chybu.
 
 Tvůrce si objednává aplikaci. Neměň rozhovor na povinné doučování, programátorský domácí úkol ani nedokončená TODO. Při předání ukaž realizaci zvolených metod, provedené kontroly a nejistoty. Automatické vyvolání skillu závisí na hostiteli; testuj ho odděleně od chování po načtení.
 

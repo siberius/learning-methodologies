@@ -1,10 +1,24 @@
 # Průvodce pro učitele
 
+## Začni cílem, ne názvem metody
+
+Napiš, co má žák dokázat a jaký má čas, pomůcky a zařízení. Chceš-li srovnat cesty, nech metodu otevřenou. Pokud už sis ji vybral, napiš kterou. Například: „Navrhni desetiminutovou simulaci pro jeden projektor. Žáci nejprve předpovědí změnu a pak svůj odhad porovnají s modelem.“ Zdůvodnění chtěj tam, kde slouží cíli. Funkční prototyp sám nedokládá, že se žáci něco naučili.
+
 ## Od metody k chování aplikace
 
-Požaduj vysvětlení, jak zvolená metoda mění průchod žáka a co bude dokladem výkonu. U vybavování vyžaduj odpověď před odhalením, u scaffoldingu dostupnou pomoc a nový samostatný případ. Tyto vlastnosti pak ověř v aplikaci. Pojmenování teorie samo postup nerealizuje. [Didaktické zdůvodnění](../references/didakticke-zduvodneni.md) propojuje metody s návrhem a jeho mezemi.
+Požaduj vysvětlení, jak zvolená metoda mění průchod žáka a co bude dokladem výkonu. U vybavování vyžaduj odpověď před odhalením, u scaffoldingu dostupnou pomoc a nový samostatný případ. Tyto vlastnosti pak ověř v aplikaci. Pojmenování teorie samo postup nerealizuje. [Didaktické zdůvodnění](../../skills/vzdelavaci-metodiky/references/didakticke-zduvodneni.md) propojuje metody s návrhem a jeho mezemi.
 
-Začni cílem, třídní situací a tím, co chceš ve výkonu žáka pozorovat. Přidej známé předpoklady, dostupný čas a zařízení. Pojmenování teorie není podmínkou dobrého zadání.
+## Konkrétní úloha i na papíře
+
+Jde o ilustrační úlohu s klíčem, ne o výsledek zkoušky ve třídě.
+
+Pro žáky, kteří znají zápis zlomku, ale zaměňují jmenovatel za velikost části, je cílem porovnávat části se zohledněním celku.
+
+**Zadání pro žáka:** „Dva papírové proužky jsou stejně dlouhé. Eva si vezme 1/3 jednoho a Tom 1/4 druhého. Kdo si vezme delší kus? Vysvětli slovy nebo obrázkem.“
+
+**Učitelský klíč a podpora:** Eva; rozdělení stejně velkých celků na tři stejné části dává větší části než rozdělení na čtyři. Přijmi správný obrázek nebo rovnocenné vysvětlení. Podle potřeby nabídni dva stejně dlouhé proužky k rozdělení a porovnání a nech žáka odpověď upravit. Takový výsledek počítej jako podporovaný. V aplikaci volba Toma zobrazí tuto ověřenou nápovědu a umožní opravu; volba Evy vyžádá vysvětlení. Nejasné vysvětlení předá učiteli k posouzení bez automatického verdiktu.
+
+**Nová samostatná úloha:** „Eva sní polovinu tabulky čokolády se 6 stejnými dílky. Tom sní třetinu tabulky s 12 stejnými dílky. Všechny dílky jsou stejně velké. Kdo sní více čokolády? Vysvětli.“ **Klíč:** Tom sní 4 dílky, Eva 3; celky mají různou velikost, proto nestačí porovnat samotné zlomky. Úlohu zadej před odhalením klíče a zaznamenej případné využití pomoci. Mění se podmínky porovnání, nejen čísla.
 
 ## Sokratické učení
 
@@ -26,9 +40,9 @@ Zóna nejbližšího vývoje pomáhá uvažovat o výkonu s podporou a bez ní. 
 
 ## RVP a ŠVP
 
-> Navrhni návaznost aktivity na doložený oddíl RVP a přiložený výňatek ŠVP. Uveď dokument a verzi, cíl aktivity, činnost žáka a doklad. Kde podklad chybí, označ návrh k potvrzení a nevytvářej identifikátor.
+> Navrhni návaznost aktivity na doložený oddíl RVP a přiložený výňatek ŠVP. Uveď dokument a verzi, cíl, činnost žáka a doklad. Vypiš zvlášť stav vazby na RVP a stav zařazení do ŠVP a ročníku. Používáme-li [D], [P], [IS] nebo [DT], označ je jako pracovní štítky. Kde podklad chybí, označ návrh k potvrzení a nevytvářej identifikátor.
 
-Používej dokument relevantní pro školu, obor a období. Příprava jedné hodiny zpravidla nedokládá úplné splnění širokého kurikulárního cíle. Pokud návaznost zatím nepotřebuješ, může vzniknout obecná pomůcka s jasně popsaným cílem.
+Používej dokument relevantní pro školu, obor a období. Datum databáze není datum účinnosti dokumentu; pokud účinnost nemáš doloženou, uveď ji jako neověřenou. Příprava jedné hodiny zpravidla nedokládá úplné splnění širokého kurikulárního cíle. Pokud návaznost zatím nepotřebuješ, může vzniknout obecná pomůcka s jasně popsaným cílem.
 
 ## Skupina a společná tabule
 

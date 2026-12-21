@@ -1,38 +1,43 @@
 # learning-methodologies
 
+[Česky](cs/README.md)
+
+Learning Methodologies is a set of instructions for an AI assistant, not a teaching app. Use it to design or review an educational game, simulation, app or standalone task, including one on paper. When the teaching approach is still open, the assistant can compare options and recommend one without making the decision for you.
+
 [![Skills.sh](https://img.shields.io/badge/skills.sh-Install-blue)](https://skills.sh/siberius/learning-methodologies)
 
-> 📖 **Článek a kontext na Vibemaker:** [Ať vaše výuková aplikace opravdu učí](https://vibemaker.cz/clanek/vzdelavaci-metodiky-pro-vibekoding/)
+> **Article and background on Vibemaker (in Czech):** [Ať vaše výuková aplikace opravdu učí](https://vibemaker.cz/clanek/vzdelavaci-metodiky-pro-vibekoding/)
 
 [![Learning Methodologies](docs/learning-methodologies.gif)](https://vibemaker.cz/clanek/vzdelavaci-metodiky-pro-vibekoding/)
 
-A portable AI skill for designing and reviewing educational applications. It connects learning goals, learner activity, feedback and evidence, then helps turn those decisions into application behavior.
-
-## Author
-
-**Luděk Sušický** — biologist, secondary-school and university teacher of computing subjects
-
-- E-mail: [ludek.susicky@gmail.com](mailto:ludek.susicky@gmail.com)
-- X: [@ludeksusicky](https://x.com/ludeksusicky)
-- LinkedIn: [Luděk Sušický](https://www.linkedin.com/in/ludek-susicky/)
-- GitHub: [@siberius](https://github.com/siberius) — more educational projects and open-source applications
-
 MIT licensed. The English edition is independent of any national curriculum and does not require runtime AI, accounts or a particular model.
 
-Current version: **1.6.2**. All language editions include a short working route, decision examples, tutor modes and resumable learning, concept maps, learner-facing text guidance, and explicit rules for model choice and escalation. Named model configurations are starting recommendations, not cross-provider test results.
+**Version 2.0.0** keeps the two installable English and Czech editions. Six other languages have their own guides and use the English skill. Each installable package is in a separate folder so it does not install the other edition or development files.
 
-The skill offers a few relevant teaching options when a new consequential choice arises: a short explanation, a concrete example and a recommendation. It remembers your choices and connects them to implementation and verification. Say “choose routine decisions for me” to delegate, or ask to compare alternatives again. Small offline activities remain small. Method cards, cognitive interface guidance and optional adaptive practice support this workflow.
+## Quick start for teachers
+
+Load `learning-methodologies` using the [pinned installation command](#installation-and-quick-start) or give your assistant the [standalone Markdown](learning-methodologies.md). Then open the project or provide the current task. Say what learners should learn and where they get stuck. For example:
+
+> Use `learning-methodologies` to review this game. When a learner makes a mistake, it only says “Incorrect”. Offer two different ways to help them notice what went wrong. For each option, describe what the learner sees and what evidence the teacher gets. Recommend one, but wait for my choice before changing the game. Keep the existing rules and layout.
+
+**Illustration, not a test result.**
+
+**Before:** A learner puts three steps in the wrong order. The game says “Incorrect”.
+**After:** The game draws attention to which step must come before another. On a further wrong attempt, it can ask a short question about that order. In a separate check without hints, the teacher can review the first submitted plan and the learner’s reason separately.
+
+For a new game, describe what learners should be able to do. For a paper task, ask for a student sheet and a separate answer key. Neither route requires a fixed sequence or an AI service in the finished activity.
+
 
 ## Why these methods guide development with AI
 
-The skill contains didactic methods suitable for designing educational applications with AI assistance. They shape what a learner does and how the application responds: retrieval governs when to reveal an answer, scaffolding governs help, assessment governs what can be inferred from a result, and learner self-regulation frameworks (e.g. FALR) govern active interaction with AI so learners do not copy answers without thinking. These choices give generated code reviewable learning requirements. Using AI at authoring time does not require an AI service in the finished application. See the [didactic rationale](references/didactic-rationale.md) for method-to-behavior examples and limits.
+The skill contains didactic methods suitable for designing educational applications with AI assistance. They shape what a learner does and how the application responds: retrieval governs when to reveal an answer, scaffolding governs help, assessment governs what can be inferred from a result, and learner self-regulation frameworks (e.g. FALR) govern active interaction with AI so learners do not copy answers without thinking. These choices give generated code reviewable learning requirements. Using AI at authoring time does not require an AI service in the finished application. See the [didactic rationale](skills/learning-methodologies/references/didactic-rationale.md) for method-to-behavior examples and limits.
 
 ## What it helps you do
 
 - Choose methods from a concrete learning need and classroom context.
 - Support learner self-regulation in a shared cognitive space with AI (FALR framework: choice, cognitive pause, evaluation and self-direction) so learners do not copy answers without thinking.
 - Design useful help, error feedback and independent practice.
-- [Investigate quiz grading errors](references/assessment.md#debugging-incorrect-grading) by reproducing the failure and testing the suspected cause before editing the answer key.
+- [Investigate quiz grading errors](skills/learning-methodologies/references/assessment.md#debugging-incorrect-grading) by reproducing the failure and testing the suspected cause before editing the answer key.
 - Separate goals, task difficulty, prerequisites and evidence of achievement.
 - Build trustworthy simulations and bounded AI tutoring when appropriate.
 - Consider accessibility, teacher control, learner data and operating constraints.
@@ -46,25 +51,19 @@ Methods include Socratic learning, the Feynman technique, the Zone of Proximal D
 Install one language edition with the [Skills CLI](https://github.com/vercel-labs/skills). `-g` selects user-level installation; `-a codex` selects Codex. Replace it with `-a claude-code` for Claude Code, or omit the agent option to choose interactively. Install only the editions you use.
 
 ```bash
-npx skills add siberius/learning-methodologies@v1.6.2 --skill learning-methodologies --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -g -a codex
 ```
 
-The tag installs the content of that release; the default branch can be newer. The CLI records the resolved commit and a hash of the installed files in `skills-lock.json`, and `npx skills check` reports local changes.
+The tag selects the published content even if the default branch is newer. After installation, check that your client can see the exact skill name and open a reference. Installation does not prove that the assistant will load it on its own.
 
-To try the skill inside one project, omit `-g` and remove it afterwards with `npx skills remove learning-methodologies`. Clients that read Markdown instructions directly can use the [standalone file](learning-methodologies.md) without an installer; the [usage guide](docs/USAGE.md) describes the manual bundle layout.
+To try the skill inside one project, omit `-g` and remove it afterwards with `npx skills remove learning-methodologies`. For a manual setup or a client that accepts Markdown directly, see the [usage guide](docs/USAGE.md).
 
 ## Choose an edition
 
-- [SKILL.md](SKILL.md) and `references/`: native bundle with conditional detail. Keep the files together.
+- [SKILL.md](skills/learning-methodologies/SKILL.md) and its adjacent `references/`: native bundle with conditional detail. Keep the files together.
 - [learning-methodologies.md](learning-methodologies.md): generated standalone file for agents accepting Markdown instructions directly. It contains the core and all references.
 
-The native and standalone formats come from the same maintained sources. Edit `SKILL.md` and the relevant reference, then regenerate the standalone edition. Do not edit the generated copy separately.
-
-## Example request
-
-> Use learning-methodologies to build an offline circuit activity for 16-year-olds. Learners should predict how resistance changes current and explain their reasoning. It will support a teacher-led discussion and must work by keyboard. Use no accounts or external AI calls.
-
-The agent should reuse this context, choose support that fits the task and identify how the activity can reveal understanding. It should ask only about missing information that changes the design.
+Both formats are built from the same sources. Use one format for a task, not both.
 
 ## Documentation
 
@@ -72,26 +71,26 @@ The agent should reuse this context, choose support that fits the task and ident
 - [Teacher guide and example briefs](docs/TEACHERS.md)
 - [Version history](CHANGELOG.md)
 
-## Language editions
+## Language guides
 
-| Language | Native package and documentation | Standalone file |
-|---|---|---|
-| English | [English](README.md) | [learning-methodologies.md](learning-methodologies.md) |
-| Czech | [Čeština](cs/README.md) | [vzdelavaci-metodiky.md](cs/vzdelavaci-metodiky.md) |
-| German | [Deutsch](de/README.md) | [lernmethoden.md](de/lernmethoden.md) |
-| Spanish | [Español](es/README.md) | [metodologias-de-aprendizaje.md](es/metodologias-de-aprendizaje.md) |
-| French | [Français](fr/README.md) | [methodologies-apprentissage.md](fr/methodologies-apprentissage.md) |
-| Polish | [Polski](pl/README.md) | [metodyki-nauczania.md](pl/metodyki-nauczania.md) |
-| Russian | [Русский](ru/README.md) | [metodiki-obucheniya.md](ru/metodiki-obucheniya.md) |
-| Ukrainian | [Українська](uk/README.md) | [metodyky-navchannya.md](uk/metodyky-navchannya.md) |
+- [English](README.md) and [Čeština](cs/README.md) have separate installable packages.
+- [Deutsch](de/README.md), [Español](es/README.md), [Français](fr/README.md), [Polski](pl/README.md), [Русский](ru/README.md) and [Українська](uk/README.md) use the English package. Ask for the output in your language.
+- The previous standalone packages and installation names remain available at [v1.6.2](https://github.com/siberius/learning-methodologies/releases/tag/v1.6.2). See [migration](docs/MIGRATION.md).
 
-All editions translate and localize the international foundation without assuming a particular country's curriculum, while the Czech edition adds conditional RVP/ŠVP guidance. Use one edition appropriate to the task. These are localized instructions, not a claim of live testing in all languages or model providers.
+The optional [Czech curriculum reference](skills/learning-methodologies/references/czech-curriculum.md) is relevant when designing for the Czech school context. The full Czech edition still includes its core and its own curriculum guidance.
 
-## Czech edition
+## What it is not
 
-[Vzdělávací metodiky](cs/README.md) adapts the same methodological foundation for Czech-language work and, where relevant, Czech schools, RVP/ŠVP, classroom conditions and answer formats. It has its own native [SKILL.md](cs/SKILL.md) and generated [standalone Markdown](cs/vzdelavaci-metodiky.md). Use one suitable language edition; loading both is not normally necessary. Shared principles are maintained together, while Czech curriculum guidance stays conditional.
+The skill helps design and review an activity. It cannot certify curriculum alignment, accessibility, subject accuracy or learning outcomes. The finished activity can work offline without accounts or an AI service. Do not send personal learner data to a model merely to design an exercise.
 
-The workflow is a design aid. It does not certify accessibility, subject accuracy or educational effectiveness. Use checks appropriate to the subject, learners and consequences.
+## Author
+
+**Luděk Sušický** — biologist, secondary-school and university teacher of computing subjects
+
+- E-mail: [ludek.susicky@gmail.com](mailto:ludek.susicky@gmail.com)
+- X: [@ludeksusicky](https://x.com/ludeksusicky)
+- LinkedIn: [Luděk Sušický](https://www.linkedin.com/in/ludek-susicky/)
+- GitHub: [@siberius](https://github.com/siberius) — more educational projects and open-source applications
 
 ## License
 
@@ -99,4 +98,6 @@ MIT, copyright 2026 Luděk Sušický. See [LICENSE](LICENSE). Preserve the copyr
 
 ## Model evaluation
 
-Use the [eight-task evaluation protocol](docs/MODEL-EVALUATION.md) to compare configurations. The protocol is prepared, not an executed benchmark.
+[Test evidence](docs/TEST-EVIDENCE.md) separates static checks, actual model runs and browser behaviour. The [eight-task model protocol](docs/MODEL-EVALUATION.md) has not been run as a complete suite. None of these checks measured learning in a classroom.
+
+[GitHub repository](https://github.com/siberius/learning-methodologies)

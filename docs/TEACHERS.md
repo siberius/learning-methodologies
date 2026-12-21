@@ -1,16 +1,30 @@
 # Teacher guide
 
+## Start with the learning goal
+
+State what the learner should be able to do and what time, devices, or materials they have. Leave the method open when you want options; name it if you have already chosen. For example: “Create a ten-minute simulation for one shared projector. Learners should predict what changes, then compare their prediction with the model.” Ask for an explanation only when it serves the learning goal. A working prototype is not a classroom outcome.
+
 ## From a method to application behavior
 
-Ask the agent to explain how each selected method changes the learner path and what evidence will be inspected. For retrieval, require a response before reveal; for scaffolding, define available help and a fresh independent task. Check these behaviors in the application. Naming a theory alone does not implement it. The [didactic rationale](../references/didactic-rationale.md) connects methods to design decisions and their limits.
-
-Start with what learners should be able to do, the teaching situation and what you want to observe. Add known constraints such as devices, available time, language and connectivity. You do not have to name a teaching theory before requesting an activity.
+Ask the agent to explain how each selected method changes the learner path and what evidence will be inspected. For retrieval, require a response before reveal; for scaffolding, define available help and a fresh independent task. Check these behaviors in the application. Naming a theory alone does not implement it. The [didactic rationale](../skills/learning-methodologies/references/didactic-rationale.md) connects methods to design decisions and their limits.
 
 ## Prepare a useful brief
 
 > Build a 15-minute offline activity for 16-year-olds who know voltage and current but confuse their relationship with resistance. Learners should predict and explain what happens when resistance changes at fixed voltage. I will use it for pair discussion. Include useful help and an independent new case. No accounts or external services.
 
 The skill should turn this into a small coherent learning design. It should reuse the information given and avoid adding unrelated methods or infrastructure.
+
+## A specific task, including on paper
+
+This is an illustrative task and answer key, not a result from a classroom trial.
+
+For learners who know fraction notation but confuse the denominator with the size of a portion, the goal is to compare portions while accounting for the whole.
+
+**Learner task:** “Two paper strips are equally long. Eva takes 1/3 of one and Tom takes 1/4 of the other. Who takes a longer piece? Explain with words or a drawing.”
+
+**Teacher key and support:** Eva; dividing equal wholes into three equal parts gives larger parts than dividing them into four. Accept an accurate drawing or equivalent explanation. If needed, offer two equally long strips to divide and compare, then let the learner revise. Count that result as supported. In an application, choosing Tom reveals this checked hint and allows revision; choosing Eva prompts an explanation. An unclear explanation goes to the teacher for review, without an automatic verdict.
+
+**New independent task:** “Eva eats half of a chocolate bar with 6 equal squares. Tom eats a third of a bar with 12 equal squares. All squares are the same size. Who eats more chocolate? Explain.” **Key:** Tom eats 4 squares, Eva 3; the wholes differ in size, so comparing the fractions alone is insufficient. Give this task before revealing its key and record whether help was used. This changes the comparison conditions, not just the numbers.
 
 ## Guided questions and explanations
 

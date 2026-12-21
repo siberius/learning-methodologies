@@ -2,23 +2,23 @@
 
 ## Kdy skill použít
 
-Při tvorbě vzdělávací aplikace, podstatné změně její výuky nebo pedagogické revizi. Pro změnu barvy tlačítka či běžnou technickou opravu bez dopadu na výuku jej nenačítej. Agent převezme dostupné informace a zeptá se na významné neznámé a otevřené výukové volby.
+Při tvorbě vzdělávací aplikace, podstatné změně výukového postupu nebo didaktické kontrole. Kratší postup se hodí pro jednu vzdělávací úlohu, i papírovou, pokud je potřeba rozhodnout o činnosti, podpoře nebo hodnocení. Kvůli barvě tlačítka ani technické opravě bez dopadu na výuku skill nepotřebuješ. Asistent vychází z dostupných informací a doptá se na to, co mění výsledek nebo rozhodnutí o výuce.
 
 ## Průběžná rozhodnutí při tvorbě
 
-Skill při nové podstatné volbě nabídne několik relevantních výukových možností: krátké vysvětlení, konkrétní příklad a doporučení. Pamatuje si volby a propojí je s implementací a ověřením. Pokynem „běžná rozhodnutí vyber za mě“ můžeš volby delegovat nebo později znovu požádat o srovnání. Malá offline pomůcka zůstává malá. Postup podporují karty metod, návrh kognitivního rozhraní a volitelné adaptivní procvičování.
+Když rozhodnutí mění, jak budou žáci pracovat, požádej o několik schůdných možností, konkrétní příklady a doporučení. Asistent může navázat na volby, které vidí v chatu nebo projektu. Pokynem „běžná rozhodnutí vyber za mě“ je můžeš delegovat v rámci úkolu. Drobná offline pomůcka nepotřebuje další infrastrukturu.
 
 ## Instalace přes skills.sh CLI
 
 Vyber jednu jazykovou variantu přes [Skills CLI](https://github.com/vercel-labs/skills). `-g` znamená instalaci pro uživatele a `-a codex` vybírá Codex. Pro Claude Code použij `-a claude-code`, případně volbu asistenta vynech a vyber ho interaktivně. Instaluj jen používané varianty.
 
 ```bash
-npx skills add siberius/learning-methodologies@v1.6.2 --skill vzdelavaci-metodiky --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v2.0.0 --skill vzdelavaci-metodiky --full-depth -g -a codex
 ```
 
-Tag udržuje instalaci na publikované verzi, výchozí větev může být novější. CLI zapíše do `skills-lock.json` commit a hash nainstalovaných souborů, takže `npx skills list` a `npx skills check` umí hlásit rozdíly na disku.
+Tag vybírá verzi **2.0.0**. Příklad ukazuje instalaci pro uživatele; instalaci pro jednotlivý projekt spravuje CLI jinak. Podrobnosti najdeš v dokumentaci CLI k vybranému režimu. Při kontrole ověř, že klient ukáže správný název skillu a asistent umí otevřít jeho referenci. To ještě není zkouška automatického načtení.
 
-Pro jeden projekt vynech `-g` a kopii potom odstraň přes `npx skills remove vzdelavaci-metodiky`. CLI nabízí i režim dočasného spuštění, který stáhne skill při spuštění asistenta. Tento repozitář ho nedokumentuje: stav, který si čtenář může prohlédnout, je připnutá kopie na disku.
+Pro jeden projekt vynech `-g` a kopii potom odstraň přes `npx skills remove vzdelavaci-metodiky`. Používej kopii s uvedenou verzí, kterou si můžeš prohlédnout před zadáním úkolu.
 
 ## Nativní balíček
 
@@ -59,21 +59,11 @@ Předej agentovi `vzdelavaci-metodiky.md` a výslovně požádej o jeho použit�
 
 U nativní verze nenačítej vše předem. Sdílená demonstrace nemusí získat individuální účty a offline kvíz nemusí získat chatbot. Jednoduchý úkol také nevyžaduje více agentů.
 
-## Udržuj jazykové varianty
+## Zdroje a jazykové varianty
 
-České jádro a reference jsou v `cs/`, anglické v kořeni projektu. Česká verze je metodickou adaptací anglického základu; kurikulární reference a české formáty odpovědí jsou její doplnění. Při společné metodické opravě zkontroluj dopad ve všech čtyřech variantách, ale nepřenášej automaticky české RVP do mezinárodní verze. Nelze ověřit shodu pouhou shodou počtu oddílů.
+Samostatné Markdowny vznikají z jádra `SKILL.md` a referencí každé edice. Používej hotové soubory; místní autorský generátor není součástí veřejné kopie ani podmínkou použití.
 
-V místním autorském checkoutu spusť z kořene projektu:
-
-```sh
-python3 testing/build_portable.py --edition all
-python3 testing/build_portable.py --edition all --check
-python3 testing/check_package.py
-```
-
-Generátor a ověřovací nástroje jsou místní vývojové soubory v ignorované složce `testing/`. Hotové distribuce jejich spuštění nevyžadují. Ruční změny generovaného souboru budou při dalším sestavení nahrazeny.
-
-Zachovej ID `vzdelavaci-metodiky`, autora, licenci a vztah k anglické verzi. Jméno komerčního modelu neurčuje instalační postup. Při změně registrace ověř čitelnost referencí a následně objevení v klientovi; existující chat může mít nabídku z předchozího načtení.
+Instalovatelné edice jsou dvě: česká a anglická. Šest dalších jazyků má [návod k přechodu](../../docs/MIGRATION.md); jejich původní balíčky zůstávají na verzi 1.6.2. Česká edice přidává podmíněná doporučení pro české školy, která do mezinárodní verze nepatří.
 
 ## Co znamená ověření
 
@@ -82,5 +72,3 @@ Kontrola metadat, odkazů a exportu prověřuje balíček. Zkušební průchod p
 Pro porovnání konfigurací použij zveřejněný [protokol osmi úloh](OVERENI-MODELU.md). Hodnoticí kritéria nepředávej testovanému modelu. Sada je připravená, dosud neprovedená; dřívější průzkumné průchody nedokládají spolehlivost napříč poskytovateli. První výstupy a opravy vykazuj odděleně.
 
 Nejprve vybírej podle náročnosti úkolu. Pokud podstatné kritérium selhává i po cílené opravě, postupuj podle pravidel zvýšení uvažování a ukončení pokusů v referenci modelů. Chybějící zdroje nebo nástroje vyšší uvažování nenahradí. Výchozí je standardní rychlost služby; placené zrychlení je samostatná autorizovaná volba.
-
-Ruská verze je v `ru/` (ID `metodiki-obucheniya`), španělská v `es/` (ID `metodologias-de-aprendizaje`). Pro samostatný export použij `--edition ru` nebo `--edition es`. Překlad sám neznamená ověřený soulad s kurikulem konkrétní země. Podle úkolu zvol jednu jazykovou verzi.

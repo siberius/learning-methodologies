@@ -1,5 +1,7 @@
 # Společné ověření modelů: osm úloh
 
+Pro doložené běhy mimo tento protokol viz [výsledky zkoušek](VYSLEDKY-TESTU.md).
+
 Stav: připravený protokol; tato sada osmi úloh zatím nebyla provedena. Dřívější průzkumné průchody nejsou výsledky této sady. Dokument slouží hodnotiteli, nenačítá se při běžné práci skillu.
 
 ## Postup

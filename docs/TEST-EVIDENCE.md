@@ -1,0 +1,23 @@
+# Test evidence
+
+The model observations below concern selected Czech-language tasks. The published baseline is 1.6.2. Some runs used earlier versions; others used a specified working copy. A passed check belongs to that run, not to the release as a whole. We distinguish actual skill loading, model responses and app behaviour in Chrome. None of these checks measured learning in a classroom.
+
+| Model and task | Skill access | Observed result |
+|---|---|---|
+| Codex CLI 0.155.1, GPT-6 Astra, earlier activation check | Native discovery, two earlier versions | Each version made the expected activation decision on 6 of 6 prompts in that small series. That was not the final candidate's end-to-end edit test. |
+| Antigravity, Gemini Hydrogen Medium, earlier design comparison | Explicit Czech skill and selected references | The method-choice wording helped the model offer more substantive design choices in selected tasks. The paired HTML prototypes both passed their browser checks, so the code did not show a clear advantage. |
+| Gemini and Claude Sonnet, Czech curriculum boundary | Explicit skill vs. a detailed brief | Seven of eight planned answers were completed and met the same criteria. Sonnet hit a usage limit for one answer. A detailed brief without the skill also succeeded. |
+| Gemini, new game and standalone paper task | Explicit skill vs. a detailed brief | Both game versions passed the checked browser paths. The skill gave a more distinct teaching alternative in the game; on paper, the brief gave the learner a more usable self-check. |
+| Gemini, ordering steps in an offline game | Explicit skill with two references vs. four | Both outputs passed 16 of 16 browser checks on each of the correct and incorrect paths. The two-reference prompt used about 35% fewer reported input tokens in this comparison. This was not a measurement of native loading or costs. |
+| Antigravity CLI 1.6.1, Gemini Hydrogen Medium, edit to an existing game | Automatic local discovery; tool log confirms a read of the candidate under a test-only name | Without being asked to use the skill, the model added a question after a second wrong practice attempt and left the rest of the file alone. The new and existing browser checks passed. This did not test priority over a global installation with the same name. |
+| Codex CLI 0.155.1, earlier native end-to-end attempt | No completed result | The default model was unavailable, and a Sol attempt stopped at its usage limit before changing the app. This was neither an activation success nor an activation failure. |
+| Codex, GPT-6 Sol, Breakout and a paper task | Six outputs across no skill, public 1.6.2 and a working copy; instructions supplied explicitly | The working copy preserved the first result and did not count the same reopened assessment as a new independent attempt. The app still forgot practice help after reload. This was not a test of automatic loading. |
+| Gemini Hydrogen Medium, spring simulation and PhET, offline working package of 21 December 2026 | Explicitly supplied Czech instruction files matching that package | The original spring run missed all three independence checks under blocked storage or after reload. PhET counted an attempt as independent with storage blocked. An experimental change outside the package corrected the independence checks for that spring output but left earlier free text visible on a shared device. A separate manual repair passed both sets of checks; this was not a new successful model output. |
+
+Browser checks used isolated sessions and synthetic content. The teacher pilot is prepared but has not been run with a participating teacher. The EN/CS offline candidate installed in a clean local project. In a separate Czech Astra/Chrome run, all nine pictured-choice checks passed, including handoff, shuffle and reload. The English skill was also exercised explicitly in one German and two Czech tasks. No test establishes automatic activation for every prompt or provider. None of these comparisons demonstrates a general advantage over a detailed brief.
+
+## Offline checks
+
+From the repository root, run `python3 -m unittest discover -s tests -v` and `python3 scripts/run_evals.py`. On 21 December 2026, 11/11 unit tests, 24/24 keyword comparisons and 15/15 static linter fixtures passed. See the [static test report](BENCHMARK.md) for what each count measures. Neither runs an AI model or measures whether the model loaded the skill. No findings from the linter means that its rules did not flag the fixture, not that an application meets all accessibility, pedagogy or safety requirements.
+
+The separate [eight-task model protocol](MODEL-EVALUATION.md) is a plan. The table above does not report a run of that full protocol.

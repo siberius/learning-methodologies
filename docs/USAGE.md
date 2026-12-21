@@ -2,25 +2,25 @@
 
 ## Select the right entry point
 
-Use the skill for a new educational application, a substantive change to its learning design or a review of that design. A cosmetic edit or ordinary bug fix does not require a teaching redesign.
+Use the skill for a new educational application, a substantive change to its learning design or a review of that design. It also has a shorter route for one learning task, including a paper task, when the activity, support or assessment needs a teaching decision. A cosmetic edit or ordinary bug fix does not require a teaching redesign.
 
 Provide the learners, goal, context and practical constraints you know. The agent should use existing information and ask about material context gaps and unresolved teaching choices. It should not repeat a fixed audience-and-tone interview or request approval for routine design choices already covered by your brief.
 
 ## Guided decisions during creation
 
-The skill offers a few relevant teaching options when a new consequential choice arises: a short explanation, a concrete example and a recommendation. It remembers your choices and connects them to implementation and verification. Say “choose routine decisions for me” to delegate, or ask to compare alternatives again. Small offline activities remain small. Method cards, cognitive interface guidance and optional adaptive practice support this workflow.
+When a teaching decision affects how learners work, ask for a few suitable options, concrete examples and a recommendation. The assistant can build on choices it can see in the chat or project. Say “choose routine decisions for me” to delegate within the current task. A small offline activity does not need additional infrastructure.
 
 ## Installation via skills.sh CLI
 
 Install one language edition with the [Skills CLI](https://github.com/vercel-labs/skills). `-g` selects user-level installation; `-a codex` selects Codex. Replace it with `-a claude-code` for Claude Code, or omit the agent option to choose interactively. Install only the editions you use.
 
 ```bash
-npx skills add siberius/learning-methodologies@v1.6.2 --skill learning-methodologies --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -g -a codex
 ```
 
-The version tag keeps the install on a published release; the default branch can be newer. The CLI records the resolved commit and a hash of the installed files in `skills-lock.json`, so `npx skills list` and `npx skills check` can report differences on disk.
+The version tag selects **2.0.0**. The example uses a user-level installation; project and user-level installations are managed separately by the CLI. Use the CLI documentation for the chosen mode. To check a setup, confirm that your client lists the intended skill and that the assistant can open a reference from it. That does not yet test automatic loading.
 
-For one project, omit `-g` and remove the copy afterwards with `npx skills remove learning-methodologies`. The CLI also offers a temporary-run mode that fetches a skill when it launches an agent. This repository does not document that mode: the state a reader can inspect is the pinned copy on disk.
+For one project, omit `-g` and remove the copy afterwards with `npx skills remove learning-methodologies`. Use a pinned copy that you can inspect before giving the assistant a task.
 
 ## Native skill bundle
 
@@ -63,19 +63,11 @@ Model names are not installation mechanisms. Compatibility depends on the host a
 
 Do not load every reference automatically in native mode. An offline quiz can provide feedback and hints without runtime AI. A teacher demonstration may need discussion prompts rather than individual records. Use one or several perspectives according to the task, without automatically launching multiple agents.
 
-## Maintain the editions
+## Sources and language editions
 
-The authoring sources are `SKILL.md` and its conditional references. The standalone file is a generated distribution artifact. In the maintainer checkout, rebuild it with:
+The standalone files are generated from each edition’s `SKILL.md` and references. Use the finished files as distributed; the maintainer’s local generator is not included in the public checkout or required for use.
 
-```sh
-python3 testing/build_portable.py
-python3 testing/build_portable.py --check
-python3 testing/build_portable.py --edition all --check
-```
-
-The builder lives in local, ignored development tooling. Distributed users can use either finished edition without running it. It embeds references with unique anchors so repeated headings remain unambiguous.
-
-Keep README and teacher examples consistent with the core. Preserve author, version, provenance and MIT licensing. For another agent, register the maintained bundle instead of creating a separate editable copy. The [Czech edition](../cs/README.md) preserves the shared principles and adds conditional local guidance. Build it with `--edition cs`, or build all four editions with `--edition all`. Check the implications for all four editions when changing a shared principle; do not automatically impose Czech curriculum requirements on international projects.
+English and Czech are installable editions. The six other languages use the English skill with localised guides. See [migration](MIGRATION.md) for v1.6.2. The [Czech edition](../cs/README.md) adds conditional guidance for Czech schools. Do not copy Czech curriculum requirements into the international edition.
 
 ## Review a result
 

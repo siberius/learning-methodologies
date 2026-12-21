@@ -1,5 +1,7 @@
 # Shared model evaluation: eight tasks
 
+For selected runs outside this protocol, see [test evidence](TEST-EVIDENCE.md).
+
 Status: protocol prepared; this eight-task suite has not been executed. Earlier exploratory runs are not results of this suite. Use this document only to evaluate the skill, not as normal instructional context.
 
 ## Procedure

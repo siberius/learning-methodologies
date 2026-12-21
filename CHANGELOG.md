@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0
+
+- Keep the installable English and Czech editions under their existing skill IDs. Six other languages now provide localised guides and use the English edition. Their former packages and installation names remain available at v1.6.2. See [migration](docs/MIGRATION.md).
+- Offer genuinely different teaching approaches when the choice is open; preserve the teacher’s decisions and keep paper activities possible.
+- Separate a correct choice, the reasons provided by the learner and evidence of an unaided attempt. Keep the first complete result when required; clearing answers on a shared device does not make an already shown task new.
+- Verify Czech RVP against its source and require a supplied or explicitly identified ŠVP. The output language does not choose the curriculum.
+- Separate static evidence from model responses and browser behaviour. These checks do not establish classroom impact.
+
 ## 1.6.2 (2026-12-13)
 
 - Add research notes to the Czech and English assessment, simulation and adaptive-practice references: informative feedback, formative self- and peer assessment, guidance in inquiry, retrieval and spacing. Distinguish design implications from evidence of classroom impact.
@@ -9,10 +17,10 @@
 
 ## 1.6.1 (2026-11-22)
 
-- Add a four-layer behavioral evaluation and benchmark suite:
-  - 24 activation trigger queries (`evals/trigger_evals.json`) measuring in-scope didactic intent vs. out-of-scope non-educational tasks (100% accuracy).
-  - Zero-dependency static didactic linter (`scripts/didactic_lint.py`) and unit tests (`tests/test_didactic_lint.py`) for sub-50ms artifact pre-checking (exposed API secrets, drag-and-drop keyboard accessibility, unhandled runtime AI timeouts, false mastery on retry, rigid Bloom progression, and naive string equality).
-  - Golden behavioral evaluation corpus of 15 scenarios across three baskets (`evals/evals.json` and `evals/corpus/`): Basket A (didactic flaws & anti-patterns), Basket B (clean true negatives preventing didactic over-engineering), and Basket C (operational, classroom, and security boundaries).
+- Add a static evaluation and benchmark suite:
+  - 24 example prompts in `evals/trigger_evals.json`. The keyword heuristic matched all 24 expected scope labels; this did not measure automatic skill loading.
+  - A static linter (`scripts/didactic_lint.py`) and unit tests (`tests/test_didactic_lint.py`) for selected patterns, including hard-coded credentials, missing keyboard handling, and ambiguous grading or retry rules.
+  - 15 static fixtures in three groups: expected findings, clean inputs and boundary examples. These check linter output, not app behaviour, accessibility or security in use.
   - Automated evaluation runner (`scripts/run_evals.py`) generating machine-readable benchmark reports in `evals/benchmark.json`.
   - Comprehensive documentation in `docs/VALIDATION.md` and `docs/BENCHMARK.md`.
 

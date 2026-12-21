@@ -1,83 +1,35 @@
-# Metodologías de aprendizaje
+# Metodologías de aprendizaje para juegos y actividades
 
-Un skill de IA portátil para diseñar y revisar aplicaciones educativas. Conecta objetivos de aprendizaje, actividad del alumnado, retroalimentación y evidencias, y ayuda a convertir esas decisiones en el comportamiento de la aplicación.
-
-## Author
-
-**Luděk Sušický** — biologist, secondary-school and university teacher of computing subjects
-
-- E-mail: [ludek.susicky@gmail.com](mailto:ludek.susicky@gmail.com)
-- X: [@ludeksusicky](https://x.com/ludeksusicky)
-- LinkedIn: [Luděk Sušický](https://www.linkedin.com/in/ludek-susicky/)
-- GitHub: [@siberius](https://github.com/siberius) — more educational projects and open-source applications
-
-Licencia MIT. Esta edición española comparte la base metodológica internacional y no presupone un currículo nacional, IA durante el uso, cuentas ni un modelo concreto.
-
-Versión actual: **1.6.2**. Las ediciones lingüísticas incluyen una ruta de trabajo breve, ejemplos de decisión, modos del tutor y aprendizaje reanudable, mapas conceptuales y reglas explícitas para elegir modelos y escalar. Las configuraciones con nombres de modelos son recomendaciones iniciales, no resultados de pruebas entre proveedores.
-
-El skill ofrece pocas opciones didácticas pertinentes ante una elección importante nueva: explicación breve, ejemplo concreto y recomendación. Recuerda tus elecciones y las conecta con implementación y comprobación. Puedes decir «elige por mí las decisiones habituales» para delegar o volver a pedir una comparación. Las actividades pequeñas sin conexión mantienen su alcance. Las fichas de métodos, la interfaz cognitiva y la práctica adaptativa opcional apoyan este proceso.
-
-## Para qué sirve
-
-- Elegir métodos a partir de una necesidad concreta y el contexto del aula.
-- Diseñar ayuda útil, retroalimentación ante errores y práctica autónoma.
-- Separar objetivos, dificultad, prerrequisitos y evidencias del logro.
-- Construir simulaciones fiables y tutoría con IA acotada cuando corresponda.
-- Considerar accesibilidad, control docente, datos del alumnado y condiciones de funcionamiento.
-- Distinguir una aplicación funcional, un diseño didáctico fundamentado y resultados de aprendizaje observados.
-- Elegir modelo, esfuerzo y velocidad adecuados mediante orientación fechada de OpenAI, Claude y Gemini, explicitando el estado de verificación.
-
-Los métodos incluyen aprendizaje socrático, técnica de Feynman, zona de desarrollo próximo y andamiaje, ejemplos resueltos, práctica de recuperación y espaciada, metacognición, indagación, juego de roles, aprendizaje entre iguales y cooperativo, proyectos y enseñanza invertida. Son opciones seleccionadas para la tarea; instalar el skill no las convierte en funciones obligatorias.
+Instala la edición común en el proyecto o adjunta el archivo Markdown completo a tu solicitud. Las instrucciones internas están en inglés; las respuestas pueden estar en español.
 
 ## Instalación
 
-Elige una edición con [Skills CLI](https://github.com/vercel-labs/skills). `-g` instala para el usuario y `-a codex` selecciona Codex. Usa `-a claude-code` para Claude Code u omite la opción para elegir interactivamente. Instala solo las ediciones que utilices.
+Ejecuta el comando de la versión actual en un proyecto de prueba.
 
-```bash
-npx skills add siberius/learning-methodologies@v1.6.2 --skill metodologias-de-aprendizaje --full-depth -g -a codex
+```sh
+npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -a codex -y --copy
 ```
 
-La etiqueta instala el contenido de esa versión; la rama predeterminada puede ser más reciente. La CLI registra el commit resuelto y un hash de los archivos instalados en `skills-lock.json`, y `npx skills check` informa de cambios locales.
+[learning-methodologies](../skills/learning-methodologies/SKILL.md)
 
-Para probar el skill en un solo proyecto, omite `-g` y elimina la copia después con `npx skills remove metodologias-de-aprendizaje`. Los clientes que leen Markdown directamente pueden usar el [archivo autónomo](metodologias-de-aprendizaje.md) sin instalador; la [guía de uso](docs/USAGE.md) describe la disposición manual del paquete.
+## Sin instalación
 
-## Elige un formato
+[Markdown](../learning-methodologies.md)
 
-- [SKILL.md](SKILL.md) y `references/`: paquete nativo con detalle condicional. Conserva los archivos juntos.
-- [metodologias-de-aprendizaje.md](metodologias-de-aprendizaje.md): archivo independiente generado para agentes que acepten instrucciones Markdown directamente. Contiene el núcleo y todas las referencias.
+## Primera consulta
 
-Ambos formatos proceden de las mismas fuentes mantenidas. Edita `SKILL.md` y la referencia pertinente y regenera después la edición independiente. No edites por separado la copia generada.
+> Propón dos formas distintas de mejorar mi juego educativo. En cada una, explica qué hará el alumnado, qué ocurrirá tras un error y cómo podré saber si resuelve un caso nuevo sin ayuda. No escribas código todavía. Responde en español.
 
-## Ejemplo de petición
 
-> Usa metodologias-de-aprendizaje para construir una actividad sin conexión sobre circuitos para estudiantes de 16 años. Deben predecir cómo cambia la corriente con la resistencia y explicar su razonamiento. Servirá para una discusión dirigida por el docente y debe poder utilizarse con teclado. Sin cuentas ni llamadas a IA externa.
 
-El agente debe reutilizar ese contexto, elegir apoyos proporcionados e identificar cómo puede revelar comprensión la actividad. Solo debe preguntar por información ausente que cambie el diseño.
+## Migración desde la edición anterior
 
-## Documentación
+La edición anterior en español sigue disponible en v1.6.2. Durante la transición, no cargues ambas ediciones en la misma conversación.
 
-- [Uso e instalación](docs/USAGE.md)
-- [Guía docente y ejemplos de peticiones](docs/TEACHERS.md)
-- [Historial de versiones](../CHANGELOG.md)
+[`metodologias-de-aprendizaje` · v1.6.2](https://github.com/siberius/learning-methodologies/tree/v1.6.2/es)
 
-## Ediciones lingüísticas
+La versión actual utiliza el skill común en inglés. Puedes solicitar la respuesta en español.
 
-La edición española adapta la misma base metodológica para trabajar en español sin imponer requisitos curriculares nacionales. La edición checa añade orientación condicional para centros checos, RVP/ŠVP, condiciones de aula y formatos de respuesta. Hay ediciones inglesa, checa, rusa y española. Utiliza una edición lingüística adecuada; normalmente no hace falta cargar varias. Mantén los principios compartidos de forma coordinada y aplica orientaciones locales solo cuando correspondan.
-
-El proceso es una ayuda de diseño. No certifica accesibilidad, precisión disciplinar ni eficacia educativa. Utiliza comprobaciones adecuadas a la materia, el alumnado y las consecuencias.
-
-## Licencia
-
-MIT, copyright 2026 Luděk Sušický. Consulta [LICENSE](LICENSE). Conserva el aviso de autoría y licencia al redistribuir cualquier formato. Las publicaciones enlazadas conservan sus propios derechos.
-
-## Evaluación de modelos
-
-Usa el [protocolo de evaluación de ocho tareas](docs/MODEL-EVALUATION.md) para comparar configuraciones. El protocolo está preparado; no es una evaluación comparativa ejecutada.
-
-## Métodos didácticos para aplicaciones creadas con IA
-
-Utiliza los métodos para traducir objetivos educativos en acciones del estudiante, reglas de retroalimentación y evidencias en la aplicación generada. La recuperación requiere un intento antes de revelar la respuesta; el andamiaje requiere ayuda accesible y distinguir desempeño con apoyo e independiente. La IA ayuda a implementar estas decisiones; el resultado necesita revisión disciplinar y didáctica. Se aplica a aplicaciones sin conexión y al uso justificado de IA durante el aprendizaje.
-
-Consulta la [justificación didáctica](references/didactic-rationale.md) al explicar la elección de un método o su implementación. Vincula métodos con decisiones de producto y evidencias necesarias.
-
-[English](../README.md) · [Čeština](../cs/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md)
+```sh
+npx skills add siberius/learning-methodologies@v1.6.2 --skill metodologias-de-aprendizaje --full-depth -a codex -y --copy
+```
