@@ -7,7 +7,7 @@ Zainstaluj wspólną edycję w projekcie lub dołącz pełny plik Markdown do po
 Uruchom polecenie instalacji bieżącej wersji w projekcie testowym.
 
 ```sh
-npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -a codex -y --copy
+npx skills add siberius/learning-methodologies@v2.0 --skill learning-methodologies --full-depth -a codex -y --copy
 ```
 
 [learning-methodologies](../skills/learning-methodologies/SKILL.md)

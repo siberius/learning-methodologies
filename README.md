@@ -12,7 +12,7 @@ Learning Methodologies is a set of instructions for an AI assistant, not a teach
 
 MIT licensed. The English edition is independent of any national curriculum and does not require runtime AI, accounts or a particular model.
 
-**Version 2.0.0** keeps the two installable English and Czech editions. Six other languages have their own guides and use the English skill. Each installable package is in a separate folder so it does not install the other edition or development files.
+**Version 2.0** keeps the two installable English and Czech editions. Six other languages have their own guides and use the English skill. Each installable package is in a separate folder so it does not install the other edition or development files. The method update adds deliberate review of correct and flawed examples, with verified teacher keys and transfer checks. It is a design aid, not evidence of learning gains.
 
 ## Quick start for teachers
 
@@ -51,7 +51,7 @@ Methods include Socratic learning, the Feynman technique, the Zone of Proximal D
 Install one language edition with the [Skills CLI](https://github.com/vercel-labs/skills). `-g` selects user-level installation; `-a codex` selects Codex. Replace it with `-a claude-code` for Claude Code, or omit the agent option to choose interactively. Install only the editions you use.
 
 ```bash
-npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v2.0 --skill learning-methodologies --full-depth -g -a codex
 ```
 
 The tag selects the published content even if the default branch is newer. After installation, check that your client can see the exact skill name and open a reference. Installation does not prove that the assistant will load it on its own.

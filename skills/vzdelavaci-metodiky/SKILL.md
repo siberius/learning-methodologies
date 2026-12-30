@@ -2,9 +2,9 @@
 name: vzdelavaci-metodiky
 description: Tvoří, didakticky upravuje a audituje vzdělávací hry, aplikace, simulace a kvízy propojením vzdělávacích cílů, potřeb žáka, činností, zpětné vazby a dokladů učení. Lehkou cestu použij také při výslovném nebo zřejmém požadavku na tvorbu či úpravu konkrétní vzdělávací úlohy včetně papírové, pokud vyžaduje didaktické rozhodnutí o aktivitě, podpoře nebo ověření. Plánování celé hodiny, obyčejné generování obsahu a technické či kosmetické změny bez didaktického dopadu samy tento skill nespouštějí.
 metadata:
-  version: "2.0.0"
+  version: "2.0"
   language: "cs"
-  based_on: "learning-methodologies@2.0.0"
+  based_on: "learning-methodologies@2.0"
   license: "MIT"
   author: "Luděk Sušický"
   repo: "https://github.com/siberius/learning-methodologies"

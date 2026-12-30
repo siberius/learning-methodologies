@@ -1,6 +1,6 @@
 # Test evidence
 
-The model observations below concern selected Czech-language tasks. The published baseline is 1.6.2. Some runs used earlier versions; others used a specified working copy. A passed check belongs to that run, not to the release as a whole. We distinguish actual skill loading, model responses and app behaviour in Chrome. None of these checks measured learning in a classroom.
+The model observations below concern selected Czech-language tasks. The comparison baseline for the earlier model runs below was 1.6.2. Some runs used earlier versions; others used a specified working copy. A passed check belongs to that run, not to the release as a whole. We distinguish actual skill loading, model responses and app behaviour in Chrome. None of these checks measured learning in a classroom.
 
 | Model and task | Skill access | Observed result |
 |---|---|---|
@@ -21,3 +21,7 @@ Browser checks used isolated sessions and synthetic content. The teacher pilot i
 From the repository root, run `python3 -m unittest discover -s tests -v` and `python3 scripts/run_evals.py`. On 21 December 2026, 11/11 unit tests, 24/24 keyword comparisons and 15/15 static linter fixtures passed. See the [static test report](BENCHMARK.md) for what each count measures. Neither runs an AI model or measures whether the model loaded the skill. No findings from the linter means that its rules did not flag the fixture, not that an application meets all accessibility, pedagogy or safety requirements.
 
 The separate [eight-task model protocol](MODEL-EVALUATION.md) is a plan. The table above does not report a run of that full protocol.
+
+## Deliberate error review: 2.0 preparation
+
+On 29 December 2026, the local release candidate passed 16 unit tests (7 existing linter tests and 9 new method checks). The new checks compare correct and defective sums on 10 specified inputs, two equivalent repairs, four unit-conversion cases, an unintended secondary defect, an ambiguous specification, English/Czech native-to-standalone parity, metadata, pinned guides and the explicit safety/assessment requirements. The existing keyword trigger and static corpus runner passed 24/24 and 15/15 respectively. These are deterministic checks of examples, generated documentation and static rules. They do not measure skill activation, a new model response, security of a downstream app or learning outcomes.
