@@ -13,7 +13,7 @@ Když rozhodnutí mění, jak budou žáci pracovat, požádej o několik schůd
 Vyber jednu jazykovou variantu přes [Skills CLI](https://github.com/vercel-labs/skills). `-g` znamená instalaci pro uživatele a `-a codex` vybírá Codex. Pro Claude Code použij `-a claude-code`, případně volbu asistenta vynech a vyber ho interaktivně. Instaluj jen používané varianty.
 
 ```bash
-npx skills add siberius/learning-methodologies@v2.0.0 --skill vzdelavaci-metodiky --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v2.0 --skill vzdelavaci-metodiky --full-depth -g -a codex
 ```
 
 Tag vybírá verzi **2.0.0**. Příklad ukazuje instalaci pro uživatele; instalaci pro jednotlivý projekt spravuje CLI jinak. Podrobnosti najdeš v dokumentaci CLI k vybranému režimu. Při kontrole ověř, že klient ukáže správný název skillu a asistent umí otevřít jeho referenci. To ještě není zkouška automatického načtení.

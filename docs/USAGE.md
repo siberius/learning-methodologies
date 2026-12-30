@@ -15,7 +15,7 @@ When a teaching decision affects how learners work, ask for a few suitable optio
 Install one language edition with the [Skills CLI](https://github.com/vercel-labs/skills). `-g` selects user-level installation; `-a codex` selects Codex. Replace it with `-a claude-code` for Claude Code, or omit the agent option to choose interactively. Install only the editions you use.
 
 ```bash
-npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v2.0 --skill learning-methodologies --full-depth -g -a codex
 ```
 
 The version tag selects **2.0.0**. The example uses a user-level installation; project and user-level installations are managed separately by the CLI. Use the CLI documentation for the chosen mode. To check a setup, confirm that your client lists the intended skill and that the assistant can open a reference from it. That does not yet test automatic loading.

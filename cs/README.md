@@ -8,7 +8,7 @@ Vzdělávací metodiky jsou instrukce pro AI asistenta, ne výuková aplikace. H
 
 [![Vzdělávací metodiky](../docs/learning-methodologies.gif)](https://vibemaker.cz/clanek/vzdelavaci-metodiky-pro-vibekoding/)
 
-**Verze 2.0.0** zachovává plný český i anglický skill. Šest dalších jazyků nabízí vlastní návod k anglickému skillu.
+**Verze 2.0** zachovává plný český i anglický skill. Šest dalších jazyků nabízí vlastní návod k anglickému skillu. Aktualizace metod přidává cílené posuzování správných i chybných řešení s ověřeným učitelským klíčem a zkouškou přenosu. Jde o pomůcku při návrhu, nikoli důkaz účinnosti výuky.
 
 ## Rychlý start pro učitele
 
@@ -29,7 +29,7 @@ U nové hry popiš, co má žák umět. U papírové úlohy si vyžádej zadán�
 Vyber jednu jazykovou variantu přes [Skills CLI](https://github.com/vercel-labs/skills). `-g` znamená instalaci pro uživatele a `-a codex` vybírá Codex. Pro Claude Code použij `-a claude-code`, případně volbu asistenta vynech a vyber ho interaktivně. Instaluj jen používané varianty.
 
 ```bash
-npx skills add siberius/learning-methodologies@v2.0.0 --skill vzdelavaci-metodiky --full-depth -g -a codex
+npx skills add siberius/learning-methodologies@v2.0 --skill vzdelavaci-metodiky --full-depth -g -a codex
 ```
 
 Tag určuje zveřejněný obsah, i když je hlavní větev novější. Po instalaci ověř, že klient vidí přesný název skillu a umí otevřít jeho referenci. Instalace sama nedokládá, že ho asistent automaticky použije.

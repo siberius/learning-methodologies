@@ -7,7 +7,7 @@ Installiere die gemeinsame Ausgabe im Projekt oder füge die vollständige Markd
 Führe den Befehl für die aktuelle Version in einem Testprojekt aus.
 
 ```sh
-npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -a codex -y --copy
+npx skills add siberius/learning-methodologies@v2.0 --skill learning-methodologies --full-depth -a codex -y --copy
 ```
 
 [learning-methodologies](../skills/learning-methodologies/SKILL.md)

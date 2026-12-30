@@ -7,7 +7,7 @@ Instala la edición común en el proyecto o adjunta el archivo Markdown completo
 Ejecuta el comando de la versión actual en un proyecto de prueba.
 
 ```sh
-npx skills add siberius/learning-methodologies@v2.0.0 --skill learning-methodologies --full-depth -a codex -y --copy
+npx skills add siberius/learning-methodologies@v2.0 --skill learning-methodologies --full-depth -a codex -y --copy
 ```
 
 [learning-methodologies](../skills/learning-methodologies/SKILL.md)

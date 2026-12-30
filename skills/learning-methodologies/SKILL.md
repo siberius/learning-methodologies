@@ -2,7 +2,7 @@
 name: learning-methodologies
 description: Create, didactically adapt or audit educational games, applications, simulations and quizzes by connecting learning goals, learner needs, activities, feedback and evidence of learning. Also use a lightweight route when the request explicitly or clearly calls for creating or adapting a specific educational task, including on paper, and requires a didactic decision about activity, support or assessment. Whole-lesson planning, ordinary content generation, and technical or cosmetic changes without didactic impact do not by themselves trigger this skill.
 metadata:
-  version: "2.0.0"
+  version: "2.0"
   license: "MIT"
   repo: "https://github.com/siberius/learning-methodologies"
   author: "Luděk Sušický"
